@@ -1,0 +1,1369 @@
+id_chamado,data_abertura,canal,categoria,agente,status,tempo_resolucao_horas,nota_satisfacao
+1001,2026-06-01 10:22,Chat do site,Pagamento/Estorno,Juliana Alves,Resolvido,18.0,
+1002,2026-06-01 14:11,WhatsApp,Entrega atrasada,Beatriz Lima,Resolvido,30.1,
+1003,2026-06-01 15:11,E-mail,Entrega atrasada,Ana Silva,Resolvido,27.2,3
+1004,2026-06-01 15:20,WhatsApp,Entrega atrasada,Ana Silva,Resolvido,16.4,4
+1005,2026-06-01 16:48,Telefone,Dúvida sobre produto,Ana Silva,Resolvido,7.3,5
+1006,2026-06-01 16:55,Telefone,Produto com defeito,Juliana Alves,Resolvido,27.4,3
+1007,2026-06-01 18:07,Loja física,Entrega atrasada,Diego Rocha,Resolvido,35.6,
+1008,2026-06-01 18:13,Telefone,Produto com defeito,Juliana Alves,Resolvido,8.4,3
+1009,2026-06-01 18:21,Chat do site,Produto com defeito,Beatriz Lima,Resolvido,19.8,
+1010,2026-06-01 20:02,E-mail,Produto com defeito,Beatriz Lima,Resolvido,17.9,4
+1011,2026-06-02 09:10,WhatsApp,Entrega atrasada,Diego Rocha,Reaberto,25.9,
+1012,2026-06-02 09:22,Chat do site,Dúvida sobre produto,Ana Silva,Resolvido,6.0,5
+1013,2026-06-02 11:58,Chat do site,Produto com defeito,Beatriz Lima,Resolvido,14.8,
+1014,2026-06-02 12:24,E-mail,Produto com defeito,Diego Rocha,Resolvido,35.7,3
+1015,2026-06-02 17:22,Chat do site,Troca/Devolução,Carlos Souza,Resolvido,20.2,3
+1016,2026-06-02 20:30,WhatsApp,Entrega atrasada,Ana Silva,Resolvido,17.8,4
+1017,2026-06-03 11:28,Telefone,Dúvida sobre produto,Ana Silva,Resolvido,4.4,5
+1018,2026-06-03 11:53,Chat do site,Entrega atrasada,Juliana Alves,Resolvido,22.7,2
+1019,2026-06-03 18:29,WhatsApp,Dúvida sobre produto,Juliana Alves,Resolvido,6.6,5
+1020,2026-06-03 20:01,Telefone,Dúvida sobre produto,Juliana Alves,Resolvido,8.7,4
+1021,2026-06-03 20:12,Telefone,Elogio,Diego Rocha,Resolvido,2.6,4
+1022,2026-06-04 09:30,WhatsApp,Pagamento/Estorno,Beatriz Lima,Resolvido,46.5,2
+1023,2026-06-04 11:43,WhatsApp,Elogio,Juliana Alves,Resolvido,2.8,5
+1024,2026-06-04 14:44,Loja física,Entrega atrasada,Ana Silva,Reaberto,40.9,2
+1025,2026-06-04 14:46,Loja física,Troca/Devolução,Juliana Alves,Resolvido,16.2,
+1026,2026-06-04 15:33,Loja física,Entrega atrasada,Diego Rocha,Resolvido,41.0,3
+1027,2026-06-04 17:21,Telefone,Entrega atrasada,Beatriz Lima,Resolvido,21.5,
+1028,2026-06-04 17:57,Telefone,Pagamento/Estorno,Beatriz Lima,Resolvido,12.4,
+1029,2026-06-04 17:59,WhatsApp,Elogio,Carlos Souza,Resolvido,12.8,5
+1030,2026-06-04 19:22,Telefone,Entrega atrasada,Ana Silva,Resolvido,28.8,1
+1031,2026-06-05 09:22,Loja física,Troca/Devolução,Diego Rocha,Resolvido,14.3,
+1032,2026-06-05 12:20,Chat do site,Elogio,Beatriz Lima,Resolvido,3.9,4
+1033,2026-06-05 14:54,E-mail,Dúvida sobre produto,Diego Rocha,Resolvido,2.4,4
+1034,2026-06-05 17:13,Telefone,Troca/Devolução,Juliana Alves,Resolvido,23.4,4
+1035,2026-06-05 20:28,Telefone,Produto com defeito,Ana Silva,Resolvido,31.6,
+1036,2026-06-06 08:43,Telefone,Entrega atrasada,Juliana Alves,Resolvido,30.8,2
+1037,2026-06-06 09:19,Loja física,Pagamento/Estorno,Beatriz Lima,Reaberto,31.7,2
+1038,2026-06-06 12:12,E-mail,Dúvida sobre produto,Diego Rocha,Resolvido,8.2,
+1039,2026-06-06 19:36,E-mail,Troca/Devolução,Carlos Souza,Resolvido,0.5,5
+1040,2026-06-07 14:15,Chat do site,Entrega atrasada,Beatriz Lima,Resolvido,10.5,3
+1041,2026-06-07 14:41,WhatsApp,Entrega atrasada,Beatriz Lima,Resolvido,22.3,4
+1042,2026-06-07 19:06,WhatsApp,Dúvida sobre produto,Carlos Souza,Resolvido,11.6,5
+1043,2026-06-07 19:56,Chat do site,Troca/Devolução,Beatriz Lima,Reaberto,22.1,2
+1044,2026-06-08 09:43,Chat do site,Produto com defeito,Juliana Alves,Resolvido,25.4,3
+1045,2026-06-08 12:06,WhatsApp,Elogio,Beatriz Lima,Resolvido,1.3,3
+1046,2026-06-08 12:44,Chat do site,Dúvida sobre produto,Carlos Souza,Resolvido,10.4,5
+1047,2026-06-08 13:45,Telefone,Elogio,Ana Silva,Resolvido,4.7,5
+1048,2026-06-08 14:23,WhatsApp,Pagamento/Estorno,Beatriz Lima,Resolvido,46.0,2
+1049,2026-06-08 14:43,Chat do site,Elogio,Ana Silva,Resolvido,0.6,5
+1050,2026-06-08 16:28,Chat do site,Elogio,Ana Silva,Resolvido,10.0,
+1051,2026-06-08 18:20,WhatsApp,Troca/Devolução,Ana Silva,Resolvido,19.6,3
+1052,2026-06-08 20:49,Chat do site,Produto com defeito,Ana Silva,Reaberto,28.6,2
+1053,2026-06-09 08:11,Chat do site,Troca/Devolução,Ana Silva,Resolvido,18.4,3
+1054,2026-06-09 17:04,Telefone,Pagamento/Estorno,Ana Silva,Resolvido,20.8,4
+1055,2026-06-09 18:59,E-mail,Troca/Devolução,Diego Rocha,Resolvido,27.7,4
+1056,2026-06-09 19:50,Telefone,Elogio,Ana Silva,Resolvido,6.2,5
+1057,2026-06-10 10:15,Chat do site,Troca/Devolução,Carlos Souza,Resolvido,15.5,3
+1058,2026-06-10 11:20,Loja física,Troca/Devolução,Juliana Alves,Resolvido,17.7,
+1059,2026-06-10 13:21,Telefone,Troca/Devolução,Carlos Souza,Resolvido,12.0,4
+1060,2026-06-10 16:26,Telefone,Entrega atrasada,Diego Rocha,Resolvido,15.2,3
+1061,2026-06-10 20:37,WhatsApp,Troca/Devolução,Juliana Alves,Resolvido,5.2,4
+1062,2026-06-11 08:08,WhatsApp,Elogio,Carlos Souza,Resolvido,6.2,5
+1063,2026-06-11 08:10,Telefone,Elogio,Beatriz Lima,Resolvido,5.0,4
+1064,2026-06-11 09:02,Telefone,Entrega atrasada,Diego Rocha,Resolvido,19.5,4
+1065,2026-06-11 09:05,Telefone,Entrega atrasada,Juliana Alves,Resolvido,34.5,3
+1066,2026-06-11 12:16,Chat do site,Dúvida sobre produto,Juliana Alves,Resolvido,5.8,4
+1067,2026-06-11 12:20,Telefone,Dúvida sobre produto,Ana Silva,Resolvido,3.8,5
+1068,2026-06-11 13:21,WhatsApp,Dúvida sobre produto,Beatriz Lima,Resolvido,7.9,5
+1069,2026-06-11 14:45,Telefone,Entrega atrasada,Ana Silva,Reaberto,32.1,1
+1070,2026-06-11 17:10,WhatsApp,Troca/Devolução,Beatriz Lima,Resolvido,2.0,1
+1071,2026-06-11 17:32,E-mail,Entrega atrasada,Carlos Souza,Resolvido,45.4,
+1072,2026-06-11 19:08,E-mail,Entrega atrasada,Beatriz Lima,Resolvido,5.1,3
+1073,2026-06-12 08:38,Telefone,Entrega atrasada,Carlos Souza,Resolvido,57.6,1
+1074,2026-06-12 10:53,E-mail,Elogio,Carlos Souza,Resolvido,8.6,
+1075,2026-06-12 12:57,Telefone,Produto com defeito,Carlos Souza,Resolvido,30.4,3
+1076,2026-06-12 13:25,Loja física,Entrega atrasada,Beatriz Lima,Resolvido,3.9,2
+1077,2026-06-12 15:13,Telefone,Produto com defeito,Beatriz Lima,Resolvido,28.0,2
+1078,2026-06-12 16:10,Telefone,Entrega atrasada,Ana Silva,Resolvido,19.8,3
+1079,2026-06-12 16:12,WhatsApp,Produto com defeito,Ana Silva,Resolvido,21.1,3
+1080,2026-06-12 17:16,Chat do site,Dúvida sobre produto,Beatriz Lima,Resolvido,9.0,2
+1081,2026-06-12 18:08,WhatsApp,Produto com defeito,Diego Rocha,Resolvido,21.4,3
+1082,2026-06-12 20:36,Loja física,Dúvida sobre produto,Carlos Souza,Resolvido,12.0,
+1083,2026-06-12 20:45,E-mail,Troca/Devolução,Beatriz Lima,Resolvido,4.9,3
+1084,2026-06-13 10:51,Telefone,Entrega atrasada,Ana Silva,Resolvido,28.2,3
+1085,2026-06-13 11:41,Chat do site,Entrega atrasada,Diego Rocha,Resolvido,38.7,3
+1086,2026-06-13 14:27,Chat do site,Entrega atrasada,Juliana Alves,Resolvido,3.1,3
+1087,2026-06-13 19:05,WhatsApp,Troca/Devolução,Juliana Alves,Resolvido,0.5,4
+1088,2026-06-13 20:44,E-mail,Entrega atrasada,Diego Rocha,Resolvido,33.7,2
+1089,2026-06-14 08:01,WhatsApp,Pagamento/Estorno,Carlos Souza,Resolvido,37.1,3
+1090,2026-06-14 08:51,Telefone,Produto com defeito,Diego Rocha,Resolvido,29.0,3
+1091,2026-06-14 09:58,Telefone,Elogio,Ana Silva,Resolvido,3.9,4
+1092,2026-06-14 11:28,Telefone,Dúvida sobre produto,Ana Silva,Resolvido,4.5,4
+1093,2026-06-14 14:14,Telefone,Troca/Devolução,Ana Silva,Resolvido,14.4,4
+1094,2026-06-14 15:26,WhatsApp,Dúvida sobre produto,Diego Rocha,Resolvido,6.5,4
+1095,2026-06-14 18:14,WhatsApp,Troca/Devolução,Carlos Souza,Resolvido,10.1,3
+1096,2026-06-14 18:36,Telefone,Produto com defeito,Diego Rocha,Resolvido,34.7,
+1097,2026-06-14 19:53,Chat do site,Entrega atrasada,Diego Rocha,Resolvido,37.7,2
+1098,2026-06-15 08:23,WhatsApp,Elogio,Juliana Alves,Resolvido,5.3,5
+1099,2026-06-15 08:24,E-mail,Produto com defeito,Diego Rocha,Resolvido,29.7,
+1100,2026-06-15 08:39,Telefone,Elogio,Diego Rocha,Resolvido,3.0,4
+1101,2026-06-15 08:46,WhatsApp,Elogio,Ana Silva,Resolvido,4.2,5
+1102,2026-06-15 10:04,Telefone,Elogio,Ana Silva,Resolvido,7.9,4
+1103,2026-06-15 10:14,Telefone,Elogio,Carlos Souza,Resolvido,6.1,4
+1104,2026-06-15 14:56,Chat do site,Troca/Devolução,Carlos Souza,Resolvido,10.9,
+1105,2026-06-15 16:48,Telefone,Pagamento/Estorno,Juliana Alves,Resolvido,22.7,2
+1106,2026-06-15 16:52,Chat do site,Elogio,Diego Rocha,Resolvido,5.1,5
+1107,2026-06-15 17:22,Chat do site,Entrega atrasada,Beatriz Lima,Resolvido,2.0,3
+1108,2026-06-15 17:46,Chat do site,Dúvida sobre produto,Beatriz Lima,Resolvido,2.5,4
+1109,2026-06-15 19:12,WhatsApp,Troca/Devolução,Ana Silva,Resolvido,3.2,5
+1110,2026-06-16 09:45,Chat do site,Elogio,Carlos Souza,Resolvido,10.4,4
+1111,2026-06-16 11:36,WhatsApp,Elogio,Beatriz Lima,Resolvido,0.5,3
+1112,2026-06-16 11:49,Telefone,Troca/Devolução,Diego Rocha,Resolvido,11.6,2
+1113,2026-06-16 12:28,Telefone,Troca/Devolução,Juliana Alves,Resolvido,9.7,
+1114,2026-06-16 14:04,WhatsApp,Elogio,Diego Rocha,Resolvido,1.2,5
+1115,2026-06-16 14:33,Telefone,Entrega atrasada,Diego Rocha,Resolvido,27.2,3
+1116,2026-06-16 18:10,WhatsApp,Produto com defeito,Juliana Alves,Resolvido,16.8,4
+1117,2026-06-17 10:24,Chat do site,Elogio,Carlos Souza,Resolvido,3.3,5
+1118,2026-06-17 11:11,Telefone,Troca/Devolução,Carlos Souza,Resolvido,20.7,3
+1119,2026-06-17 11:40,WhatsApp,Dúvida sobre produto,Juliana Alves,Resolvido,7.4,5
+1120,2026-06-17 12:49,Telefone,Entrega atrasada,Carlos Souza,Resolvido,20.6,3
+1121,2026-06-17 14:22,WhatsApp,Elogio,Ana Silva,Resolvido,5.8,4
+1122,2026-06-17 19:01,WhatsApp,Pagamento/Estorno,Beatriz Lima,Reaberto,53.2,1
+1123,2026-06-17 19:21,Telefone,Elogio,Diego Rocha,Resolvido,7.0,5
+1124,2026-06-18 08:23,WhatsApp,Pagamento/Estorno,Beatriz Lima,Resolvido,31.0,3
+1125,2026-06-18 10:44,WhatsApp,Produto com defeito,Ana Silva,Resolvido,9.4,
+1126,2026-06-18 11:45,Chat do site,Elogio,Juliana Alves,Resolvido,3.8,5
+1127,2026-06-18 12:08,WhatsApp,Troca/Devolução,Beatriz Lima,Resolvido,18.9,4
+1128,2026-06-18 16:25,Chat do site,Dúvida sobre produto,Beatriz Lima,Resolvido,1.8,5
+1129,2026-06-18 17:25,WhatsApp,Produto com defeito,Diego Rocha,Resolvido,20.3,
+1130,2026-06-18 19:36,WhatsApp,Pagamento/Estorno,Juliana Alves,Resolvido,34.1,3
+1131,2026-06-18 19:47,Telefone,Produto com defeito,Beatriz Lima,Resolvido,30.8,3
+1132,2026-06-18 20:00,WhatsApp,Troca/Devolução,Ana Silva,Resolvido,11.6,4
+1133,2026-06-19 11:38,Chat do site,Elogio,Diego Rocha,Resolvido,7.3,3
+1134,2026-06-19 11:41,Chat do site,Entrega atrasada,Beatriz Lima,Resolvido,41.6,3
+1135,2026-06-19 13:14,Loja física,Elogio,Carlos Souza,Resolvido,2.2,5
+1136,2026-06-19 13:43,Telefone,Entrega atrasada,Carlos Souza,Resolvido,51.0,1
+1137,2026-06-19 14:00,WhatsApp,Troca/Devolução,Carlos Souza,Resolvido,32.1,
+1138,2026-06-19 16:54,WhatsApp,Dúvida sobre produto,Juliana Alves,Resolvido,7.5,4
+1139,2026-06-19 19:51,WhatsApp,Dúvida sobre produto,Diego Rocha,Resolvido,8.1,5
+1140,2026-06-20 11:10,Chat do site,Produto com defeito,Carlos Souza,Resolvido,43.8,4
+1141,2026-06-20 14:30,Loja física,Entrega atrasada,Juliana Alves,Resolvido,33.8,3
+1142,2026-06-20 15:37,WhatsApp,Elogio,Ana Silva,Resolvido,4.9,5
+1143,2026-06-20 19:24,Loja física,Troca/Devolução,Ana Silva,Resolvido,15.5,4
+1144,2026-06-20 20:07,Chat do site,Troca/Devolução,Carlos Souza,Resolvido,26.7,4
+1145,2026-06-21 09:47,Telefone,Entrega atrasada,Beatriz Lima,Resolvido,23.4,2
+1146,2026-06-21 10:53,Telefone,Elogio,Ana Silva,Resolvido,3.5,
+1147,2026-06-21 15:00,WhatsApp,Entrega atrasada,Diego Rocha,Resolvido,19.4,
+1148,2026-06-21 17:42,Telefone,Troca/Devolução,Carlos Souza,Resolvido,9.3,4
+1149,2026-06-21 17:45,Telefone,Troca/Devolução,Ana Silva,Resolvido,19.8,4
+1150,2026-06-21 18:42,Telefone,Entrega atrasada,Beatriz Lima,Resolvido,27.9,3
+1151,2026-06-21 19:05,Chat do site,Dúvida sobre produto,Diego Rocha,Resolvido,7.5,5
+1152,2026-06-21 19:36,Telefone,Troca/Devolução,Juliana Alves,Resolvido,12.7,4
+1153,2026-06-22 08:07,E-mail,Produto com defeito,Ana Silva,Resolvido,18.2,5
+1154,2026-06-22 10:45,Loja física,Troca/Devolução,Diego Rocha,Resolvido,33.1,3
+1155,2026-06-22 12:50,Telefone,Entrega atrasada,Beatriz Lima,Resolvido,4.6,2
+1156,2026-06-22 14:19,WhatsApp,Entrega atrasada,Juliana Alves,Resolvido,15.0,
+1157,2026-06-23 09:00,E-mail,Entrega atrasada,Diego Rocha,Resolvido,14.7,5
+1158,2026-06-23 09:45,Chat do site,Troca/Devolução,Carlos Souza,Reaberto,11.3,
+1159,2026-06-23 13:58,Telefone,Elogio,Beatriz Lima,Resolvido,9.4,5
+1160,2026-06-23 16:03,Telefone,Entrega atrasada,Diego Rocha,Resolvido,18.9,4
+1161,2026-06-24 08:30,WhatsApp,Troca/Devolução,Beatriz Lima,Resolvido,3.6,4
+1162,2026-06-24 11:31,Chat do site,Dúvida sobre produto,Beatriz Lima,Resolvido,4.6,4
+1163,2026-06-24 12:10,WhatsApp,Produto com defeito,Carlos Souza,Resolvido,9.7,3
+1164,2026-06-24 13:51,WhatsApp,Troca/Devolução,Ana Silva,Resolvido,19.6,4
+1165,2026-06-24 15:18,Telefone,Elogio,Diego Rocha,Resolvido,6.6,
+1166,2026-06-24 16:00,Chat do site,Dúvida sobre produto,Ana Silva,Resolvido,9.8,3
+1167,2026-06-24 16:30,Telefone,Troca/Devolução,Carlos Souza,Resolvido,8.1,5
+1168,2026-06-24 18:08,Chat do site,Entrega atrasada,Carlos Souza,Resolvido,45.3,3
+1169,2026-06-25 09:31,WhatsApp,Dúvida sobre produto,Ana Silva,Resolvido,0.5,5
+1170,2026-06-25 10:52,Telefone,Entrega atrasada,Carlos Souza,Resolvido,30.2,3
+1171,2026-06-25 12:40,WhatsApp,Troca/Devolução,Juliana Alves,Resolvido,5.9,
+1172,2026-06-25 13:34,Chat do site,Entrega atrasada,Carlos Souza,Resolvido,29.3,3
+1173,2026-06-25 14:47,WhatsApp,Pagamento/Estorno,Carlos Souza,Resolvido,46.9,2
+1174,2026-06-25 18:53,Chat do site,Troca/Devolução,Beatriz Lima,Reaberto,15.3,2
+1175,2026-06-25 19:24,Chat do site,Dúvida sobre produto,Diego Rocha,Resolvido,6.1,4
+1176,2026-06-25 19:51,Telefone,Elogio,Ana Silva,Resolvido,3.5,5
+1177,2026-06-25 20:29,Telefone,Troca/Devolução,Ana Silva,Resolvido,0.5,3
+1178,2026-06-25 20:30,WhatsApp,Troca/Devolução,Carlos Souza,Resolvido,27.9,3
+1179,2026-06-26 09:55,Chat do site,Elogio,Juliana Alves,Resolvido,5.2,5
+1180,2026-06-26 10:32,Chat do site,Elogio,Carlos Souza,Resolvido,12.0,4
+1181,2026-06-26 10:57,Telefone,Pagamento/Estorno,Beatriz Lima,Resolvido,25.5,4
+1182,2026-06-26 11:07,Chat do site,Troca/Devolução,Carlos Souza,Resolvido,36.4,3
+1183,2026-06-26 13:17,Loja física,Entrega atrasada,Beatriz Lima,Resolvido,24.1,3
+1184,2026-06-26 13:41,Chat do site,Produto com defeito,Juliana Alves,Resolvido,30.7,
+1185,2026-06-26 15:57,Loja física,Elogio,Diego Rocha,Resolvido,4.5,
+1186,2026-06-26 17:17,Telefone,Troca/Devolução,Juliana Alves,Resolvido,16.8,4
+1187,2026-06-26 18:51,Telefone,Troca/Devolução,Diego Rocha,Resolvido,32.3,4
+1188,2026-06-26 19:41,WhatsApp,Troca/Devolução,Ana Silva,Resolvido,14.8,3
+1189,2026-06-26 20:10,Loja física,Dúvida sobre produto,Juliana Alves,Resolvido,4.6,5
+1190,2026-06-26 20:32,Loja física,Produto com defeito,Juliana Alves,Resolvido,20.1,3
+1191,2026-06-27 09:39,E-mail,Dúvida sobre produto,Carlos Souza,Resolvido,6.3,
+1192,2026-06-27 10:00,Telefone,Entrega atrasada,Juliana Alves,Resolvido,30.0,3
+1193,2026-06-27 11:00,WhatsApp,Entrega atrasada,Beatriz Lima,Reaberto,55.0,2
+1194,2026-06-27 12:48,Chat do site,Dúvida sobre produto,Diego Rocha,Resolvido,0.5,5
+1195,2026-06-27 12:58,WhatsApp,Produto com defeito,Ana Silva,Resolvido,11.3,4
+1196,2026-06-27 14:04,WhatsApp,Entrega atrasada,Diego Rocha,Resolvido,29.9,2
+1197,2026-06-27 14:34,Chat do site,Pagamento/Estorno,Carlos Souza,Resolvido,35.9,4
+1198,2026-06-27 18:25,Telefone,Entrega atrasada,Juliana Alves,Resolvido,27.2,3
+1199,2026-06-28 08:02,Telefone,Troca/Devolução,Carlos Souza,Resolvido,17.7,
+1200,2026-06-28 09:39,Telefone,Produto com defeito,Carlos Souza,Resolvido,10.0,3
+1201,2026-06-28 13:13,Telefone,Troca/Devolução,Ana Silva,Resolvido,8.2,4
+1202,2026-06-28 13:37,Chat do site,Elogio,Ana Silva,Resolvido,7.3,5
+1203,2026-06-28 14:12,E-mail,Elogio,Carlos Souza,Resolvido,12.6,5
+1204,2026-06-28 15:32,WhatsApp,Entrega atrasada,Juliana Alves,Reaberto,38.7,1
+1205,2026-06-28 16:51,Chat do site,Pagamento/Estorno,Diego Rocha,Reaberto,22.1,2
+1206,2026-06-28 20:49,Telefone,Pagamento/Estorno,Beatriz Lima,Reaberto,30.8,
+1207,2026-06-29 13:19,WhatsApp,Elogio,Diego Rocha,Resolvido,2.3,
+1208,2026-06-29 13:22,Telefone,Troca/Devolução,Juliana Alves,Resolvido,19.1,4
+1209,2026-06-29 14:05,E-mail,Entrega atrasada,Diego Rocha,Resolvido,26.4,3
+1210,2026-06-29 14:40,Telefone,Elogio,Diego Rocha,Resolvido,3.2,5
+1211,2026-06-29 15:20,WhatsApp,Elogio,Beatriz Lima,Resolvido,3.3,5
+1212,2026-06-30 08:55,Telefone,Entrega atrasada,Carlos Souza,Resolvido,38.7,2
+1213,2026-06-30 11:12,Chat do site,Elogio,Carlos Souza,Resolvido,2.7,5
+1214,2026-06-30 13:13,Chat do site,Pagamento/Estorno,Ana Silva,Resolvido,28.0,4
+1215,2026-06-30 13:44,WhatsApp,Dúvida sobre produto,Juliana Alves,Resolvido,6.4,4
+1216,2026-06-30 18:22,Chat do site,Produto com defeito,Juliana Alves,Resolvido,9.4,4
+1217,2026-06-30 20:09,Telefone,Entrega atrasada,Beatriz Lima,Resolvido,19.5,
+1218,2026-06-30 20:40,E-mail,Dúvida sobre produto,Beatriz Lima,Reaberto,9.5,2
+1219,2026-06-30 20:49,E-mail,Entrega atrasada,Beatriz Lima,Resolvido,4.4,4
+1220,2026-07-01 11:11,WhatsApp,Dúvida sobre produto,Juliana Alves,Resolvido,8.1,5
+1221,2026-07-01 18:23,Telefone,Troca/Devolução,Carlos Souza,Resolvido,13.8,4
+1222,2026-07-01 18:33,WhatsApp,Troca/Devolução,Diego Rocha,Resolvido,24.9,
+1223,2026-07-01 18:47,Chat do site,Entrega atrasada,Carlos Souza,Resolvido,24.4,2
+1224,2026-07-01 18:53,WhatsApp,Produto com defeito,Ana Silva,Resolvido,11.9,4
+1225,2026-07-02 12:15,Chat do site,Produto com defeito,Ana Silva,Resolvido,11.6,
+1226,2026-07-02 13:23,WhatsApp,Dúvida sobre produto,Ana Silva,Resolvido,3.4,
+1227,2026-07-02 13:48,Telefone,Elogio,Diego Rocha,Resolvido,7.5,
+1228,2026-07-02 14:29,Telefone,Dúvida sobre produto,Juliana Alves,Resolvido,3.4,5
+1229,2026-07-02 15:01,Chat do site,Elogio,Juliana Alves,Resolvido,5.8,4
+1230,2026-07-02 17:00,Telefone,Dúvida sobre produto,Beatriz Lima,Resolvido,5.7,4
+1231,2026-07-02 17:56,Telefone,Dúvida sobre produto,Beatriz Lima,Resolvido,16.6,
+1232,2026-07-02 19:27,WhatsApp,Troca/Devolução,Beatriz Lima,Resolvido,9.9,3
+1233,2026-07-02 20:30,Chat do site,Pagamento/Estorno,Ana Silva,Resolvido,21.1,3
+1234,2026-07-02 20:35,WhatsApp,Troca/Devolução,Diego Rocha,Resolvido,0.6,4
+1235,2026-07-03 10:16,Chat do site,Entrega atrasada,Beatriz Lima,Reaberto,14.4,2
+1236,2026-07-03 10:39,E-mail,Pagamento/Estorno,Diego Rocha,Resolvido,15.4,3
+1237,2026-07-03 12:06,Telefone,Elogio,Ana Silva,Resolvido,1.0,5
+1238,2026-07-03 12:11,WhatsApp,Elogio,Diego Rocha,Resolvido,8.1,5
+1239,2026-07-03 12:58,E-mail,Elogio,Ana Silva,Resolvido,3.9,5
+1240,2026-07-03 14:23,Loja física,Entrega atrasada,Diego Rocha,Resolvido,26.9,3
+1241,2026-07-03 14:34,E-mail,Dúvida sobre produto,Diego Rocha,Resolvido,7.6,
+1242,2026-07-03 19:02,Loja física,Elogio,Juliana Alves,Resolvido,4.5,3
+1243,2026-07-03 20:41,Telefone,Produto com defeito,Diego Rocha,Resolvido,30.0,4
+1244,2026-07-04 08:35,E-mail,Pagamento/Estorno,Beatriz Lima,Resolvido,45.3,1
+1245,2026-07-04 08:56,Loja física,Dúvida sobre produto,Diego Rocha,Resolvido,14.7,5
+1246,2026-07-04 10:19,Telefone,Dúvida sobre produto,Juliana Alves,Resolvido,5.4,4
+1247,2026-07-04 17:32,WhatsApp,Pagamento/Estorno,Ana Silva,Resolvido,2.3,3
+1248,2026-07-05 08:33,Loja física,Elogio,Ana Silva,Resolvido,4.8,5
+1249,2026-07-05 11:01,WhatsApp,Troca/Devolução,Carlos Souza,Resolvido,32.8,1
+1250,2026-07-06 09:30,Telefone,Troca/Devolução,Juliana Alves,Resolvido,21.5,4
+1251,2026-07-06 10:27,E-mail,Dúvida sobre produto,Ana Silva,Resolvido,5.2,
+1252,2026-07-06 14:46,Telefone,Elogio,Diego Rocha,Resolvido,2.0,4
+1253,2026-07-06 16:43,WhatsApp,Troca/Devolução,Juliana Alves,Resolvido,15.2,4
+1254,2026-07-06 16:45,E-mail,Dúvida sobre produto,Carlos Souza,Resolvido,13.9,3
+1255,2026-07-06 17:32,Loja física,Entrega atrasada,Beatriz Lima,Resolvido,0.5,
+1256,2026-07-06 20:37,Loja física,Pagamento/Estorno,Diego Rocha,Resolvido,41.3,1
+1257,2026-07-07 08:10,Chat do site,Troca/Devolução,Juliana Alves,Resolvido,8.2,
+1258,2026-07-07 09:15,Loja física,Troca/Devolução,Beatriz Lima,Resolvido,16.3,4
+1259,2026-07-07 13:22,Telefone,Dúvida sobre produto,Diego Rocha,Resolvido,5.3,5
+1260,2026-07-07 18:10,Chat do site,Elogio,Carlos Souza,Resolvido,5.2,4
+1261,2026-07-08 09:20,WhatsApp,Dúvida sobre produto,Carlos Souza,Resolvido,12.7,4
+1262,2026-07-08 18:57,Telefone,Dúvida sobre produto,Ana Silva,Resolvido,7.9,5
+1263,2026-07-08 20:37,WhatsApp,Dúvida sobre produto,Carlos Souza,Resolvido,6.9,
+1264,2026-07-08 20:49,Telefone,Dúvida sobre produto,Carlos Souza,Resolvido,2.0,5
+1265,2026-07-09 10:56,Chat do site,Elogio,Carlos Souza,Resolvido,6.5,4
+1266,2026-07-09 11:26,WhatsApp,Entrega atrasada,Diego Rocha,Resolvido,14.2,
+1267,2026-07-09 11:56,WhatsApp,Entrega atrasada,Carlos Souza,Resolvido,45.3,2
+1268,2026-07-09 15:52,Telefone,Troca/Devolução,Diego Rocha,Resolvido,13.1,4
+1269,2026-07-09 17:19,Telefone,Dúvida sobre produto,Ana Silva,Resolvido,15.1,5
+1270,2026-07-09 19:47,Chat do site,Pagamento/Estorno,Beatriz Lima,Resolvido,10.7,
+1271,2026-07-09 20:10,WhatsApp,Dúvida sobre produto,Ana Silva,Resolvido,9.1,5
+1272,2026-07-10 08:09,WhatsApp,Entrega atrasada,Beatriz Lima,Resolvido,15.1,2
+1273,2026-07-10 08:52,WhatsApp,Produto com defeito,Beatriz Lima,Resolvido,17.3,
+1274,2026-07-10 09:16,WhatsApp,Elogio,Diego Rocha,Resolvido,6.1,5
+1275,2026-07-10 09:50,Telefone,Dúvida sobre produto,Beatriz Lima,Resolvido,4.7,4
+1276,2026-07-10 10:09,WhatsApp,Troca/Devolução,Carlos Souza,Resolvido,33.5,3
+1277,2026-07-10 10:37,Chat do site,Troca/Devolução,Beatriz Lima,Resolvido,10.9,5
+1278,2026-07-10 12:00,E-mail,Entrega atrasada,Beatriz Lima,Resolvido,34.1,3
+1279,2026-07-10 12:31,Telefone,Entrega atrasada,Ana Silva,Resolvido,31.8,3
+1280,2026-07-10 14:31,WhatsApp,Pagamento/Estorno,Diego Rocha,Resolvido,63.7,1
+1281,2026-07-10 17:22,WhatsApp,Elogio,Juliana Alves,Resolvido,6.9,
+1282,2026-07-10 17:37,WhatsApp,Entrega atrasada,Juliana Alves,Resolvido,28.2,5
+1283,2026-07-10 20:59,Loja física,Elogio,Diego Rocha,Resolvido,2.9,4
+1284,2026-07-11 08:45,Telefone,Pagamento/Estorno,Juliana Alves,Resolvido,20.8,2
+1285,2026-07-11 10:28,WhatsApp,Entrega atrasada,Juliana Alves,Resolvido,35.3,2
+1286,2026-07-11 12:34,WhatsApp,Produto com defeito,Carlos Souza,Resolvido,44.5,4
+1287,2026-07-11 13:01,WhatsApp,Produto com defeito,Carlos Souza,Resolvido,26.7,3
+1288,2026-07-11 13:48,E-mail,Elogio,Ana Silva,Resolvido,4.8,5
+1289,2026-07-11 16:38,Telefone,Entrega atrasada,Beatriz Lima,Resolvido,24.0,2
+1290,2026-07-12 09:12,WhatsApp,Dúvida sobre produto,Juliana Alves,Resolvido,9.2,
+1291,2026-07-12 10:08,Chat do site,Entrega atrasada,Diego Rocha,Reaberto,18.3,
+1292,2026-07-12 12:13,WhatsApp,Troca/Devolução,Diego Rocha,Resolvido,22.6,4
+1293,2026-07-12 17:12,Chat do site,Elogio,Beatriz Lima,Resolvido,7.5,3
+1294,2026-07-12 17:48,Telefone,Elogio,Beatriz Lima,Resolvido,2.8,4
+1295,2026-07-13 09:02,Chat do site,Entrega atrasada,Carlos Souza,Resolvido,38.6,3
+1296,2026-07-13 10:44,WhatsApp,Dúvida sobre produto,Ana Silva,Resolvido,7.4,5
+1297,2026-07-13 17:41,Telefone,Elogio,Diego Rocha,Resolvido,11.2,4
+1298,2026-07-13 19:17,Telefone,Pagamento/Estorno,Ana Silva,Reaberto,53.6,
+1299,2026-07-14 11:50,Loja física,Troca/Devolução,Beatriz Lima,Resolvido,23.1,5
+1300,2026-07-14 11:58,Chat do site,Elogio,Diego Rocha,Resolvido,6.3,
+1301,2026-07-14 14:33,WhatsApp,Produto com defeito,Beatriz Lima,Resolvido,23.7,3
+1302,2026-07-14 17:03,Telefone,Entrega atrasada,Ana Silva,Resolvido,0.5,
+1303,2026-07-14 17:54,WhatsApp,Troca/Devolução,Juliana Alves,Resolvido,6.4,4
+1304,2026-07-14 19:33,Telefone,Elogio,Ana Silva,Resolvido,7.7,5
+1305,2026-07-14 20:51,Chat do site,Entrega atrasada,Juliana Alves,Resolvido,55.4,2
+1306,2026-07-15 08:11,E-mail,Produto com defeito,Juliana Alves,Resolvido,17.4,4
+1307,2026-07-15 08:46,Chat do site,Dúvida sobre produto,Beatriz Lima,Resolvido,0.5,5
+1308,2026-07-15 09:36,Telefone,Dúvida sobre produto,Ana Silva,Resolvido,8.5,4
+1309,2026-07-15 10:05,Loja física,Dúvida sobre produto,Diego Rocha,Resolvido,1.4,5
+1310,2026-07-15 15:36,WhatsApp,Elogio,Beatriz Lima,Resolvido,2.8,5
+1311,2026-07-15 15:38,WhatsApp,Dúvida sobre produto,Juliana Alves,Resolvido,5.4,4
+1312,2026-07-15 17:32,Chat do site,Dúvida sobre produto,Diego Rocha,Resolvido,5.8,5
+1313,2026-07-15 17:45,Telefone,Elogio,Beatriz Lima,Resolvido,7.0,4
+1314,2026-07-15 17:50,Chat do site,Pagamento/Estorno,Beatriz Lima,Reaberto,21.2,2
+1315,2026-07-15 17:56,Chat do site,Pagamento/Estorno,Beatriz Lima,Resolvido,9.5,2
+1316,2026-07-16 09:15,Telefone,Dúvida sobre produto,Diego Rocha,Resolvido,7.6,
+1317,2026-07-16 11:18,Telefone,Elogio,Ana Silva,Resolvido,1.5,4
+1318,2026-07-16 12:51,Loja física,Elogio,Juliana Alves,Resolvido,2.5,5
+1319,2026-07-16 14:28,Loja física,Dúvida sobre produto,Beatriz Lima,Resolvido,11.5,
+1320,2026-07-16 16:49,Telefone,Produto com defeito,Carlos Souza,Reaberto,39.2,2
+1321,2026-07-16 19:52,Telefone,Elogio,Juliana Alves,Resolvido,5.8,
+1322,2026-07-16 20:30,E-mail,Pagamento/Estorno,Beatriz Lima,Resolvido,2.6,3
+1323,2026-07-17 12:09,Chat do site,Troca/Devolução,Diego Rocha,Resolvido,24.6,4
+1324,2026-07-17 12:48,Chat do site,Produto com defeito,Carlos Souza,Reaberto,27.6,2
+1325,2026-07-17 15:05,Telefone,Dúvida sobre produto,Diego Rocha,Resolvido,5.3,5
+1326,2026-07-17 15:59,Chat do site,Dúvida sobre produto,Beatriz Lima,Resolvido,6.3,
+1327,2026-07-17 16:00,WhatsApp,Dúvida sobre produto,Juliana Alves,Resolvido,6.7,3
+1328,2026-07-17 16:49,Chat do site,Elogio,Ana Silva,Resolvido,3.0,5
+1329,2026-07-17 17:58,WhatsApp,Elogio,Carlos Souza,Resolvido,8.4,4
+1330,2026-07-17 19:06,E-mail,Produto com defeito,Ana Silva,Resolvido,12.9,
+1331,2026-07-18 14:00,Telefone,Produto com defeito,Diego Rocha,Resolvido,23.0,3
+1332,2026-07-18 15:59,E-mail,Entrega atrasada,Juliana Alves,Resolvido,36.8,4
+1333,2026-07-19 08:46,Telefone,Troca/Devolução,Juliana Alves,Resolvido,16.3,4
+1334,2026-07-19 08:52,Loja física,Entrega atrasada,Juliana Alves,Resolvido,39.5,2
+1335,2026-07-19 11:45,WhatsApp,Dúvida sobre produto,Diego Rocha,Resolvido,13.0,4
+1336,2026-07-19 13:53,WhatsApp,Entrega atrasada,Juliana Alves,Resolvido,12.4,
+1337,2026-07-19 15:28,WhatsApp,Pagamento/Estorno,Beatriz Lima,Resolvido,21.4,
+1338,2026-07-19 17:36,WhatsApp,Produto com defeito,Juliana Alves,Resolvido,19.4,2
+1339,2026-07-19 17:52,Chat do site,Elogio,Carlos Souza,Resolvido,8.6,5
+1340,2026-07-19 18:44,Chat do site,Elogio,Diego Rocha,Resolvido,5.7,5
+1341,2026-07-20 08:25,E-mail,Produto com defeito,Beatriz Lima,Resolvido,25.3,4
+1342,2026-07-20 09:18,Loja física,Troca/Devolução,Beatriz Lima,Resolvido,15.0,4
+1343,2026-07-20 11:16,WhatsApp,Troca/Devolução,Beatriz Lima,Resolvido,11.7,4
+1344,2026-07-20 12:37,E-mail,Troca/Devolução,Diego Rocha,Resolvido,21.7,5
+1345,2026-07-20 13:58,Telefone,Pagamento/Estorno,Diego Rocha,Reaberto,21.3,2
+1346,2026-07-20 15:15,Loja física,Entrega atrasada,Diego Rocha,Resolvido,29.3,4
+1347,2026-07-20 15:42,Telefone,Dúvida sobre produto,Beatriz Lima,Resolvido,9.5,3
+1348,2026-07-20 15:58,WhatsApp,Troca/Devolução,Carlos Souza,Resolvido,21.7,4
+1349,2026-07-20 16:21,WhatsApp,Elogio,Ana Silva,Resolvido,2.1,5
+1350,2026-07-20 18:24,Telefone,Entrega atrasada,Carlos Souza,Resolvido,23.5,3
+1351,2026-07-20 18:39,E-mail,Produto com defeito,Juliana Alves,Resolvido,21.5,
+1352,2026-07-20 20:52,Telefone,Pagamento/Estorno,Carlos Souza,Resolvido,20.7,3
+1353,2026-07-21 09:03,Chat do site,Entrega atrasada,Beatriz Lima,Resolvido,23.7,5
+1354,2026-07-21 09:20,WhatsApp,Elogio,Ana Silva,Resolvido,1.6,4
+1355,2026-07-21 15:32,Telefone,Produto com defeito,Ana Silva,Resolvido,6.4,4
+1356,2026-07-21 18:14,Chat do site,Entrega atrasada,Diego Rocha,Resolvido,29.5,2
+1357,2026-07-21 18:21,Telefone,Troca/Devolução,Carlos Souza,Resolvido,7.5,
+1358,2026-07-22 10:23,Loja física,Elogio,Beatriz Lima,Resolvido,8.2,4
+1359,2026-07-22 11:11,WhatsApp,Dúvida sobre produto,Carlos Souza,Resolvido,16.8,4
+1360,2026-07-22 14:01,WhatsApp,Pagamento/Estorno,Juliana Alves,Reaberto,36.9,
+1361,2026-07-22 14:47,Telefone,Dúvida sobre produto,Juliana Alves,Resolvido,10.8,5
+1362,2026-07-22 16:35,WhatsApp,Troca/Devolução,Juliana Alves,Resolvido,6.3,
+1363,2026-07-22 17:34,Chat do site,Entrega atrasada,Diego Rocha,Resolvido,34.8,2
+1364,2026-07-22 17:51,Telefone,Produto com defeito,Diego Rocha,Resolvido,27.5,3
+1365,2026-07-23 09:24,Loja física,Troca/Devolução,Beatriz Lima,Resolvido,19.9,4
+1366,2026-07-23 10:49,WhatsApp,Entrega atrasada,Juliana Alves,Resolvido,5.2,3
+1367,2026-07-23 13:10,Telefone,Troca/Devolução,Carlos Souza,Resolvido,41.0,
+1368,2026-07-23 19:27,Telefone,Entrega atrasada,Juliana Alves,Resolvido,25.7,
+1369,2026-07-24 08:08,WhatsApp,Pagamento/Estorno,Carlos Souza,Resolvido,38.7,3
+1370,2026-07-24 09:55,Loja física,Pagamento/Estorno,Carlos Souza,Resolvido,17.6,4
+1371,2026-07-24 10:12,Chat do site,Produto com defeito,Diego Rocha,Reaberto,14.2,2
+1372,2026-07-24 10:26,Loja física,Dúvida sobre produto,Diego Rocha,Resolvido,9.2,5
+1373,2026-07-24 14:43,Chat do site,Dúvida sobre produto,Ana Silva,Resolvido,10.6,
+1374,2026-07-24 14:56,Chat do site,Elogio,Ana Silva,Resolvido,4.7,
+1375,2026-07-24 15:40,E-mail,Produto com defeito,Juliana Alves,Resolvido,17.0,3
+1376,2026-07-24 16:32,Loja física,Entrega atrasada,Carlos Souza,Resolvido,19.2,3
+1377,2026-07-24 20:03,WhatsApp,Entrega atrasada,Juliana Alves,Resolvido,39.2,
+1378,2026-07-25 10:40,E-mail,Pagamento/Estorno,Diego Rocha,Resolvido,42.2,2
+1379,2026-07-25 11:38,Telefone,Pagamento/Estorno,Juliana Alves,Resolvido,51.3,3
+1380,2026-07-25 14:05,Telefone,Entrega atrasada,Diego Rocha,Resolvido,46.7,
+1381,2026-07-25 15:03,Chat do site,Troca/Devolução,Diego Rocha,Resolvido,23.7,
+1382,2026-07-25 15:56,Telefone,Elogio,Ana Silva,Resolvido,6.9,4
+1383,2026-07-25 17:41,WhatsApp,Elogio,Beatriz Lima,Resolvido,10.3,5
+1384,2026-07-25 18:00,Telefone,Entrega atrasada,Diego Rocha,Resolvido,22.4,1
+1385,2026-07-25 18:16,Telefone,Produto com defeito,Diego Rocha,Resolvido,18.7,4
+1386,2026-07-25 20:19,WhatsApp,Troca/Devolução,Diego Rocha,Resolvido,33.1,3
+1387,2026-07-26 08:55,WhatsApp,Troca/Devolução,Beatriz Lima,Resolvido,22.9,3
+1388,2026-07-26 09:40,Telefone,Troca/Devolução,Diego Rocha,Resolvido,15.6,5
+1389,2026-07-26 11:28,Telefone,Dúvida sobre produto,Juliana Alves,Resolvido,8.6,3
+1390,2026-07-26 13:47,E-mail,Pagamento/Estorno,Carlos Souza,Resolvido,34.1,2
+1391,2026-07-26 16:25,Telefone,Produto com defeito,Juliana Alves,Resolvido,36.7,3
+1392,2026-07-26 18:03,Telefone,Troca/Devolução,Beatriz Lima,Resolvido,11.7,4
+1393,2026-07-26 18:43,E-mail,Produto com defeito,Juliana Alves,Resolvido,35.0,3
+1394,2026-07-27 08:52,E-mail,Troca/Devolução,Ana Silva,Resolvido,0.5,
+1395,2026-07-27 10:06,Chat do site,Elogio,Juliana Alves,Resolvido,3.9,
+1396,2026-07-27 11:33,Chat do site,Elogio,Ana Silva,Resolvido,3.7,5
+1397,2026-07-27 14:03,WhatsApp,Produto com defeito,Ana Silva,Resolvido,15.7,4
+1398,2026-07-27 15:16,Chat do site,Troca/Devolução,Carlos Souza,Resolvido,31.2,4
+1399,2026-07-27 16:27,WhatsApp,Entrega atrasada,Juliana Alves,Resolvido,38.9,
+1400,2026-07-27 17:15,Telefone,Entrega atrasada,Ana Silva,Resolvido,15.7,3
+1401,2026-07-27 17:22,Telefone,Elogio,Ana Silva,Resolvido,6.5,5
+1402,2026-07-27 18:05,Loja física,Troca/Devolução,Beatriz Lima,Resolvido,26.6,
+1403,2026-07-27 20:46,Telefone,Troca/Devolução,Beatriz Lima,Resolvido,27.5,3
+1404,2026-07-27 20:47,Loja física,Entrega atrasada,Juliana Alves,Resolvido,14.8,
+1405,2026-07-28 08:58,Telefone,Pagamento/Estorno,Beatriz Lima,Resolvido,55.9,2
+1406,2026-07-28 11:11,Chat do site,Produto com defeito,Diego Rocha,Resolvido,30.2,
+1407,2026-07-28 13:25,E-mail,Produto com defeito,Ana Silva,Resolvido,41.0,3
+1408,2026-07-28 15:11,Loja física,Pagamento/Estorno,Carlos Souza,Resolvido,26.0,3
+1409,2026-07-28 19:01,Telefone,Troca/Devolução,Ana Silva,Resolvido,4.3,5
+1410,2026-07-29 12:17,Telefone,Troca/Devolução,Carlos Souza,Resolvido,25.6,4
+1411,2026-07-29 14:21,Telefone,Produto com defeito,Ana Silva,Resolvido,16.6,3
+1412,2026-07-29 14:29,Chat do site,Elogio,Ana Silva,Resolvido,6.9,4
+1413,2026-07-29 16:32,Chat do site,Elogio,Diego Rocha,Resolvido,1.9,5
+1414,2026-07-29 19:40,E-mail,Elogio,Juliana Alves,Resolvido,0.5,5
+1415,2026-07-29 20:19,Telefone,Pagamento/Estorno,Ana Silva,Resolvido,16.8,
+1416,2026-07-30 08:29,WhatsApp,Entrega atrasada,Beatriz Lima,Resolvido,43.9,4
+1417,2026-07-30 09:10,Loja física,Pagamento/Estorno,Juliana Alves,Resolvido,4.9,3
+1418,2026-07-30 09:12,WhatsApp,Entrega atrasada,Carlos Souza,Resolvido,27.3,3
+1419,2026-07-30 10:27,Telefone,Troca/Devolução,Ana Silva,Resolvido,12.7,4
+1420,2026-07-30 11:47,WhatsApp,Produto com defeito,Carlos Souza,Resolvido,14.8,4
+1421,2026-07-30 12:08,Chat do site,Troca/Devolução,Carlos Souza,Resolvido,13.9,4
+1422,2026-07-30 13:40,Telefone,Pagamento/Estorno,Ana Silva,Resolvido,15.2,
+1423,2026-07-30 14:10,Telefone,Elogio,Beatriz Lima,Resolvido,7.3,
+1424,2026-07-31 09:37,WhatsApp,Produto com defeito,Beatriz Lima,Resolvido,26.5,3
+1425,2026-07-31 12:05,Telefone,Elogio,Ana Silva,Resolvido,4.3,
+1426,2026-07-31 12:16,Telefone,Troca/Devolução,Ana Silva,Resolvido,19.3,2
+1427,2026-07-31 13:06,WhatsApp,Produto com defeito,Beatriz Lima,Resolvido,35.7,2
+1428,2026-07-31 16:33,WhatsApp,Elogio,Diego Rocha,Resolvido,14.8,5
+1429,2026-07-31 19:02,Telefone,Dúvida sobre produto,Beatriz Lima,Resolvido,4.2,5
+1430,2026-07-31 19:25,Chat do site,Elogio,Ana Silva,Resolvido,2.8,
+1431,2026-07-31 19:54,Telefone,Produto com defeito,Juliana Alves,Resolvido,18.5,4
+1432,2026-08-01 09:47,E-mail,Dúvida sobre produto,Carlos Souza,Resolvido,9.7,4
+1433,2026-08-01 11:16,WhatsApp,Entrega atrasada,Beatriz Lima,Resolvido,22.1,3
+1434,2026-08-01 12:47,WhatsApp,Troca/Devolução,Beatriz Lima,Resolvido,16.0,
+1435,2026-08-02 08:23,Loja física,Pagamento/Estorno,Carlos Souza,Resolvido,33.9,3
+1436,2026-08-02 09:07,Telefone,Troca/Devolução,Juliana Alves,Resolvido,6.0,
+1437,2026-08-02 15:43,Telefone,Troca/Devolução,Ana Silva,Resolvido,3.2,4
+1438,2026-08-02 15:45,Chat do site,Pagamento/Estorno,Diego Rocha,Resolvido,9.5,
+1439,2026-08-02 16:48,E-mail,Elogio,Carlos Souza,Resolvido,3.9,4
+1440,2026-08-03 08:27,E-mail,Produto com defeito,Diego Rocha,Resolvido,14.3,2
+1441,2026-08-03 10:35,Chat do site,Pagamento/Estorno,Diego Rocha,Resolvido,30.4,
+1442,2026-08-03 15:10,Chat do site,Dúvida sobre produto,Beatriz Lima,Resolvido,1.4,3
+1443,2026-08-03 18:18,WhatsApp,Dúvida sobre produto,Juliana Alves,Resolvido,0.5,4
+1444,2026-08-04 10:58,Telefone,Entrega atrasada,Juliana Alves,Resolvido,32.2,
+1445,2026-08-04 12:57,Telefone,Troca/Devolução,Juliana Alves,Resolvido,20.7,5
+1446,2026-08-04 14:44,Chat do site,Elogio,Carlos Souza,Resolvido,5.6,5
+1447,2026-08-04 15:44,WhatsApp,Dúvida sobre produto,Ana Silva,Resolvido,4.9,4
+1448,2026-08-04 15:54,Chat do site,Troca/Devolução,Diego Rocha,Resolvido,13.5,5
+1449,2026-08-04 17:44,Chat do site,Pagamento/Estorno,Juliana Alves,Resolvido,66.9,1
+1450,2026-08-04 20:28,Telefone,Dúvida sobre produto,Beatriz Lima,Resolvido,6.4,
+1451,2026-08-05 08:47,E-mail,Troca/Devolução,Ana Silva,Resolvido,20.1,4
+1452,2026-08-05 09:51,E-mail,Produto com defeito,Beatriz Lima,Resolvido,35.8,3
+1453,2026-08-05 11:20,Loja física,Pagamento/Estorno,Diego Rocha,Reaberto,54.1,2
+1454,2026-08-05 11:37,WhatsApp,Entrega atrasada,Carlos Souza,Reaberto,46.3,1
+1455,2026-08-05 11:41,Chat do site,Entrega atrasada,Juliana Alves,Resolvido,14.8,3
+1456,2026-08-05 11:48,E-mail,Elogio,Juliana Alves,Resolvido,7.3,5
+1457,2026-08-05 12:15,Telefone,Troca/Devolução,Juliana Alves,Resolvido,20.3,
+1458,2026-08-05 12:33,WhatsApp,Troca/Devolução,Ana Silva,Resolvido,11.9,4
+1459,2026-08-05 13:29,Chat do site,Troca/Devolução,Beatriz Lima,Resolvido,20.9,4
+1460,2026-08-05 14:30,Telefone,Troca/Devolução,Diego Rocha,Resolvido,19.0,3
+1461,2026-08-05 14:43,WhatsApp,Produto com defeito,Ana Silva,Resolvido,26.6,2
+1462,2026-08-05 15:47,Telefone,Troca/Devolução,Carlos Souza,Resolvido,10.1,4
+1463,2026-08-05 20:32,E-mail,Produto com defeito,Beatriz Lima,Resolvido,18.2,5
+1464,2026-08-05 20:39,Telefone,Entrega atrasada,Juliana Alves,Resolvido,21.9,3
+1465,2026-08-06 08:19,Telefone,Entrega atrasada,Beatriz Lima,Resolvido,18.2,2
+1466,2026-08-06 09:10,Telefone,Entrega atrasada,Carlos Souza,Reaberto,59.3,2
+1467,2026-08-06 10:23,Telefone,Dúvida sobre produto,Beatriz Lima,Resolvido,10.1,
+1468,2026-08-06 12:40,Chat do site,Entrega atrasada,Ana Silva,Resolvido,49.5,2
+1469,2026-08-06 14:17,WhatsApp,Elogio,Diego Rocha,Resolvido,8.1,
+1470,2026-08-06 19:28,Chat do site,Entrega atrasada,Diego Rocha,Resolvido,19.3,3
+1471,2026-08-06 20:27,Chat do site,Elogio,Carlos Souza,Resolvido,9.2,5
+1472,2026-08-06 20:53,WhatsApp,Produto com defeito,Juliana Alves,Resolvido,11.8,3
+1473,2026-08-07 09:06,Telefone,Entrega atrasada,Beatriz Lima,Resolvido,16.1,
+1474,2026-08-07 09:59,Telefone,Troca/Devolução,Diego Rocha,Resolvido,22.4,
+1475,2026-08-07 10:03,WhatsApp,Entrega atrasada,Diego Rocha,Resolvido,33.8,
+1476,2026-08-07 10:44,E-mail,Entrega atrasada,Diego Rocha,Resolvido,31.4,3
+1477,2026-08-07 13:53,Chat do site,Elogio,Beatriz Lima,Resolvido,8.2,5
+1478,2026-08-07 14:39,E-mail,Dúvida sobre produto,Beatriz Lima,Resolvido,10.4,4
+1479,2026-08-07 16:23,Telefone,Elogio,Juliana Alves,Resolvido,10.7,4
+1480,2026-08-07 16:35,E-mail,Elogio,Diego Rocha,Resolvido,5.0,4
+1481,2026-08-07 16:39,Telefone,Dúvida sobre produto,Diego Rocha,Resolvido,8.5,4
+1482,2026-08-07 17:46,Loja física,Entrega atrasada,Ana Silva,Resolvido,9.9,4
+1483,2026-08-07 18:24,Chat do site,Produto com defeito,Juliana Alves,Resolvido,18.6,5
+1484,2026-08-07 18:44,Chat do site,Produto com defeito,Beatriz Lima,Resolvido,28.2,4
+1485,2026-08-07 18:50,WhatsApp,Produto com defeito,Beatriz Lima,Resolvido,20.0,2
+1486,2026-08-07 18:55,Telefone,Entrega atrasada,Carlos Souza,Resolvido,3.9,3
+1487,2026-08-08 11:36,Telefone,Produto com defeito,Juliana Alves,Resolvido,7.0,
+1488,2026-08-08 13:04,WhatsApp,Troca/Devolução,Beatriz Lima,Resolvido,25.3,3
+1489,2026-08-08 17:53,Telefone,Produto com defeito,Beatriz Lima,Resolvido,19.5,3
+1490,2026-08-08 18:20,Chat do site,Entrega atrasada,Diego Rocha,Resolvido,37.6,3
+1491,2026-08-08 19:00,Chat do site,Troca/Devolução,Carlos Souza,Resolvido,29.8,
+1492,2026-08-09 14:01,Telefone,Produto com defeito,Juliana Alves,Resolvido,25.4,4
+1493,2026-08-09 15:19,Loja física,Troca/Devolução,Juliana Alves,Resolvido,28.0,3
+1494,2026-08-09 19:25,Loja física,Troca/Devolução,Carlos Souza,Resolvido,7.5,5
+1495,2026-08-10 13:08,E-mail,Entrega atrasada,Carlos Souza,Resolvido,20.2,4
+1496,2026-08-10 15:10,WhatsApp,Dúvida sobre produto,Juliana Alves,Resolvido,8.0,5
+1497,2026-08-10 17:33,Chat do site,Dúvida sobre produto,Diego Rocha,Resolvido,5.8,4
+1498,2026-08-10 18:32,WhatsApp,Pagamento/Estorno,Juliana Alves,Resolvido,42.2,3
+1499,2026-08-11 08:54,WhatsApp,Produto com defeito,Juliana Alves,Resolvido,30.2,3
+1500,2026-08-11 09:40,Telefone,Entrega atrasada,Ana Silva,Reaberto,26.1,2
+1501,2026-08-11 11:25,Telefone,Produto com defeito,Ana Silva,Reaberto,19.9,2
+1502,2026-08-11 11:50,Loja física,Elogio,Ana Silva,Resolvido,5.2,
+1503,2026-08-11 16:29,WhatsApp,Produto com defeito,Ana Silva,Resolvido,14.0,3
+1504,2026-08-11 17:01,Telefone,Dúvida sobre produto,Ana Silva,Resolvido,7.0,
+1505,2026-08-11 19:08,WhatsApp,Elogio,Carlos Souza,Resolvido,2.4,5
+1506,2026-08-12 08:32,WhatsApp,Pagamento/Estorno,Ana Silva,Resolvido,16.7,5
+1507,2026-08-12 08:33,Telefone,Troca/Devolução,Diego Rocha,Resolvido,22.3,4
+1508,2026-08-12 09:42,Chat do site,Entrega atrasada,Carlos Souza,Reaberto,76.1,1
+1509,2026-08-12 09:48,WhatsApp,Entrega atrasada,Ana Silva,Resolvido,3.5,5
+1510,2026-08-12 10:20,Telefone,Troca/Devolução,Beatriz Lima,Resolvido,17.5,4
+1511,2026-08-12 13:39,Chat do site,Dúvida sobre produto,Carlos Souza,Resolvido,9.7,5
+1512,2026-08-12 15:09,Chat do site,Dúvida sobre produto,Diego Rocha,Resolvido,11.1,5
+1513,2026-08-12 16:28,WhatsApp,Troca/Devolução,Diego Rocha,Resolvido,21.8,5
+1514,2026-08-13 09:18,Chat do site,Produto com defeito,Carlos Souza,Resolvido,26.4,4
+1515,2026-08-13 09:32,Chat do site,Entrega atrasada,Ana Silva,Resolvido,25.3,3
+1516,2026-08-13 10:42,E-mail,Entrega atrasada,Beatriz Lima,Resolvido,17.6,3
+1517,2026-08-13 11:58,WhatsApp,Pagamento/Estorno,Beatriz Lima,Resolvido,31.1,3
+1518,2026-08-13 13:39,Telefone,Dúvida sobre produto,Diego Rocha,Resolvido,9.3,5
+1519,2026-08-13 14:07,E-mail,Troca/Devolução,Beatriz Lima,Resolvido,31.0,4
+1520,2026-08-13 14:12,Chat do site,Elogio,Ana Silva,Resolvido,5.0,5
+1521,2026-08-13 15:27,WhatsApp,Elogio,Juliana Alves,Resolvido,3.3,
+1522,2026-08-13 18:40,Loja física,Entrega atrasada,Carlos Souza,Reaberto,16.3,2
+1523,2026-08-13 19:16,E-mail,Entrega atrasada,Juliana Alves,Resolvido,17.1,4
+1524,2026-08-14 08:00,Telefone,Entrega atrasada,Juliana Alves,Resolvido,24.3,3
+1525,2026-08-14 09:39,Telefone,Dúvida sobre produto,Ana Silva,Resolvido,0.5,5
+1526,2026-08-14 11:38,E-mail,Troca/Devolução,Beatriz Lima,Resolvido,28.7,4
+1527,2026-08-14 13:15,WhatsApp,Produto com defeito,Carlos Souza,Resolvido,30.9,3
+1528,2026-08-14 14:52,WhatsApp,Entrega atrasada,Diego Rocha,Resolvido,21.6,4
+1529,2026-08-14 15:33,Telefone,Elogio,Diego Rocha,Resolvido,5.2,
+1530,2026-08-14 15:39,Telefone,Dúvida sobre produto,Carlos Souza,Resolvido,4.6,4
+1531,2026-08-14 17:19,Telefone,Elogio,Ana Silva,Resolvido,2.8,4
+1532,2026-08-14 18:02,Chat do site,Dúvida sobre produto,Carlos Souza,Resolvido,13.1,
+1533,2026-08-14 19:43,WhatsApp,Troca/Devolução,Carlos Souza,Resolvido,10.6,5
+1534,2026-08-14 20:51,WhatsApp,Dúvida sobre produto,Carlos Souza,Reaberto,5.3,2
+1535,2026-08-15 17:05,Telefone,Elogio,Beatriz Lima,Resolvido,7.7,5
+1536,2026-08-15 17:54,WhatsApp,Dúvida sobre produto,Ana Silva,Resolvido,3.7,4
+1537,2026-08-16 15:14,Telefone,Entrega atrasada,Carlos Souza,Resolvido,30.1,3
+1538,2026-08-16 18:45,Telefone,Pagamento/Estorno,Diego Rocha,Resolvido,21.4,3
+1539,2026-08-16 20:31,Telefone,Elogio,Ana Silva,Resolvido,7.7,
+1540,2026-08-16 20:45,WhatsApp,Dúvida sobre produto,Beatriz Lima,Resolvido,7.0,
+1541,2026-08-17 10:33,Telefone,Troca/Devolução,Juliana Alves,Resolvido,7.5,4
+1542,2026-08-17 13:15,E-mail,Troca/Devolução,Carlos Souza,Resolvido,11.2,5
+1543,2026-08-17 14:36,E-mail,Entrega atrasada,Beatriz Lima,Resolvido,28.1,
+1544,2026-08-17 15:32,E-mail,Entrega atrasada,Carlos Souza,Resolvido,15.8,3
+1545,2026-08-17 20:28,E-mail,Pagamento/Estorno,Beatriz Lima,Reaberto,20.6,
+1546,2026-08-18 08:19,E-mail,Dúvida sobre produto,Carlos Souza,Resolvido,6.2,5
+1547,2026-08-18 09:05,Telefone,Dúvida sobre produto,Diego Rocha,Resolvido,6.1,5
+1548,2026-08-18 10:37,Loja física,Troca/Devolução,Juliana Alves,Resolvido,25.2,
+1549,2026-08-18 18:22,E-mail,Entrega atrasada,Carlos Souza,Resolvido,43.2,
+1550,2026-08-18 18:37,WhatsApp,Troca/Devolução,Beatriz Lima,Resolvido,9.5,
+1551,2026-08-18 19:25,Telefone,Pagamento/Estorno,Ana Silva,Resolvido,40.3,3
+1552,2026-08-18 20:24,WhatsApp,Pagamento/Estorno,Ana Silva,Resolvido,15.3,2
+1553,2026-08-19 09:54,Telefone,Pagamento/Estorno,Juliana Alves,Resolvido,23.6,2
+1554,2026-08-19 11:33,WhatsApp,Troca/Devolução,Beatriz Lima,Resolvido,18.4,4
+1555,2026-08-19 13:32,Telefone,Elogio,Ana Silva,Resolvido,3.8,5
+1556,2026-08-19 15:33,Chat do site,Troca/Devolução,Beatriz Lima,Resolvido,9.6,
+1557,2026-08-19 15:45,WhatsApp,Produto com defeito,Carlos Souza,Resolvido,30.1,
+1558,2026-08-19 16:34,Telefone,Troca/Devolução,Juliana Alves,Resolvido,3.9,
+1559,2026-08-19 17:24,WhatsApp,Elogio,Carlos Souza,Resolvido,5.1,4
+1560,2026-08-19 20:05,Loja física,Pagamento/Estorno,Ana Silva,Reaberto,34.5,2
+1561,2026-08-20 14:38,Telefone,Entrega atrasada,Ana Silva,Resolvido,33.3,3
+1562,2026-08-20 16:48,WhatsApp,Troca/Devolução,Beatriz Lima,Resolvido,42.7,2
+1563,2026-08-21 11:34,E-mail,Elogio,Ana Silva,Resolvido,7.1,5
+1564,2026-08-21 12:05,WhatsApp,Troca/Devolução,Carlos Souza,Resolvido,0.5,4
+1565,2026-08-21 12:17,WhatsApp,Troca/Devolução,Juliana Alves,Resolvido,5.9,3
+1566,2026-08-21 12:41,Loja física,Entrega atrasada,Carlos Souza,Resolvido,30.6,
+1567,2026-08-21 13:49,Chat do site,Pagamento/Estorno,Diego Rocha,Resolvido,58.2,
+1568,2026-08-21 14:51,WhatsApp,Entrega atrasada,Carlos Souza,Resolvido,39.9,
+1569,2026-08-21 16:33,WhatsApp,Produto com defeito,Juliana Alves,Resolvido,37.9,4
+1570,2026-08-22 09:29,WhatsApp,Pagamento/Estorno,Carlos Souza,Resolvido,59.0,2
+1571,2026-08-22 13:54,Chat do site,Entrega atrasada,Juliana Alves,Resolvido,28.9,
+1572,2026-08-22 13:58,Telefone,Entrega atrasada,Juliana Alves,Resolvido,13.4,
+1573,2026-08-22 15:41,WhatsApp,Dúvida sobre produto,Diego Rocha,Resolvido,6.8,
+1574,2026-08-22 16:45,Chat do site,Dúvida sobre produto,Ana Silva,Resolvido,4.5,4
+1575,2026-08-23 10:40,Chat do site,Entrega atrasada,Ana Silva,Resolvido,26.4,3
+1576,2026-08-23 11:16,Telefone,Pagamento/Estorno,Beatriz Lima,Resolvido,12.2,3
+1577,2026-08-23 14:31,Telefone,Produto com defeito,Carlos Souza,Resolvido,32.0,
+1578,2026-08-23 14:32,Telefone,Elogio,Juliana Alves,Resolvido,2.5,5
+1579,2026-08-23 16:24,Telefone,Entrega atrasada,Carlos Souza,Resolvido,37.5,3
+1580,2026-08-24 08:26,Telefone,Elogio,Juliana Alves,Resolvido,3.1,4
+1581,2026-08-24 08:58,Loja física,Produto com defeito,Carlos Souza,Resolvido,22.8,5
+1582,2026-08-24 10:38,Chat do site,Elogio,Carlos Souza,Resolvido,7.8,4
+1583,2026-08-24 15:40,Chat do site,Pagamento/Estorno,Carlos Souza,Resolvido,52.0,2
+1584,2026-08-24 20:52,WhatsApp,Elogio,Ana Silva,Resolvido,2.6,5
+1585,2026-08-25 09:23,Chat do site,Entrega atrasada,Carlos Souza,Resolvido,11.8,3
+1586,2026-08-25 09:26,Chat do site,Troca/Devolução,Beatriz Lima,Resolvido,18.7,
+1587,2026-08-25 11:32,Telefone,Entrega atrasada,Diego Rocha,Resolvido,26.9,
+1588,2026-08-25 11:32,E-mail,Troca/Devolução,Ana Silva,Resolvido,10.2,5
+1589,2026-08-25 11:43,Chat do site,Elogio,Ana Silva,Resolvido,1.9,5
+1590,2026-08-25 12:32,Loja física,Elogio,Diego Rocha,Resolvido,6.3,3
+1591,2026-08-25 12:45,WhatsApp,Entrega atrasada,Diego Rocha,Reaberto,29.6,2
+1592,2026-08-25 15:10,Telefone,Dúvida sobre produto,Juliana Alves,Resolvido,7.5,5
+1593,2026-08-26 08:04,Telefone,Pagamento/Estorno,Carlos Souza,Resolvido,32.6,3
+1594,2026-08-26 09:43,Loja física,Entrega atrasada,Diego Rocha,Resolvido,33.1,4
+1595,2026-08-26 13:18,Telefone,Elogio,Carlos Souza,Resolvido,8.5,5
+1596,2026-08-26 14:07,WhatsApp,Dúvida sobre produto,Beatriz Lima,Resolvido,9.5,5
+1597,2026-08-27 10:10,WhatsApp,Produto com defeito,Juliana Alves,Resolvido,22.3,4
+1598,2026-08-27 11:28,WhatsApp,Entrega atrasada,Carlos Souza,Resolvido,62.8,1
+1599,2026-08-27 13:42,WhatsApp,Pagamento/Estorno,Diego Rocha,Resolvido,43.2,2
+1600,2026-08-27 17:42,Chat do site,Troca/Devolução,Diego Rocha,Resolvido,11.6,4
+1601,2026-08-28 13:23,WhatsApp,Dúvida sobre produto,Diego Rocha,Resolvido,6.6,4
+1602,2026-08-28 13:54,Telefone,Troca/Devolução,Ana Silva,Resolvido,5.0,3
+1603,2026-08-28 14:10,Loja física,Troca/Devolução,Carlos Souza,Resolvido,19.2,4
+1604,2026-08-28 15:07,Chat do site,Entrega atrasada,Ana Silva,Resolvido,11.9,
+1605,2026-08-28 18:07,Telefone,Troca/Devolução,Juliana Alves,Resolvido,4.5,1
+1606,2026-08-29 17:13,Chat do site,Entrega atrasada,Carlos Souza,Resolvido,49.2,3
+1607,2026-08-29 20:21,WhatsApp,Pagamento/Estorno,Ana Silva,Resolvido,19.8,
+1608,2026-08-30 10:52,WhatsApp,Dúvida sobre produto,Juliana Alves,Resolvido,0.5,5
+1609,2026-08-30 12:06,E-mail,Pagamento/Estorno,Juliana Alves,Resolvido,21.6,4
+1610,2026-08-30 14:00,WhatsApp,Produto com defeito,Juliana Alves,Resolvido,25.9,
+1611,2026-08-30 19:17,WhatsApp,Elogio,Beatriz Lima,Resolvido,3.6,
+1612,2026-08-31 08:44,WhatsApp,Elogio,Beatriz Lima,Resolvido,9.2,
+1613,2026-08-31 09:07,E-mail,Entrega atrasada,Beatriz Lima,Reaberto,37.5,1
+1614,2026-08-31 10:39,Chat do site,Dúvida sobre produto,Diego Rocha,Resolvido,14.6,4
+1615,2026-08-31 10:52,E-mail,Pagamento/Estorno,Juliana Alves,Resolvido,29.6,4
+1616,2026-08-31 11:04,E-mail,Troca/Devolução,Ana Silva,Resolvido,0.5,3
+1617,2026-08-31 13:31,Telefone,Pagamento/Estorno,Diego Rocha,Resolvido,0.5,
+1618,2026-08-31 13:42,Telefone,Dúvida sobre produto,Diego Rocha,Resolvido,3.3,5
+1619,2026-08-31 13:45,WhatsApp,Entrega atrasada,Beatriz Lima,Resolvido,29.5,
+1620,2026-08-31 15:45,Loja física,Entrega atrasada,Diego Rocha,Resolvido,36.2,2
+1621,2026-08-31 19:13,Loja física,Dúvida sobre produto,Beatriz Lima,Resolvido,6.4,4
+1622,2026-08-31 20:02,Chat do site,Entrega atrasada,Carlos Souza,Resolvido,52.3,1
+1623,2026-09-01 09:19,WhatsApp,Troca/Devolução,Diego Rocha,Resolvido,15.4,5
+1624,2026-09-01 10:03,WhatsApp,Troca/Devolução,Beatriz Lima,Resolvido,15.7,3
+1625,2026-09-01 10:53,Telefone,Dúvida sobre produto,Diego Rocha,Resolvido,2.9,5
+1626,2026-09-01 13:18,Telefone,Dúvida sobre produto,Beatriz Lima,Resolvido,5.2,4
+1627,2026-09-01 15:12,Chat do site,Pagamento/Estorno,Beatriz Lima,Resolvido,49.0,1
+1628,2026-09-01 16:36,Telefone,Produto com defeito,Ana Silva,Resolvido,2.2,5
+1629,2026-09-01 16:56,Chat do site,Entrega atrasada,Juliana Alves,Resolvido,6.2,2
+1630,2026-09-01 18:14,Telefone,Elogio,Ana Silva,Resolvido,2.8,5
+1631,2026-09-01 18:24,Loja física,Entrega atrasada,Diego Rocha,Resolvido,16.7,1
+1632,2026-09-02 12:50,E-mail,Produto com defeito,Beatriz Lima,Resolvido,43.0,3
+1633,2026-09-02 15:44,Chat do site,Pagamento/Estorno,Ana Silva,Resolvido,21.7,3
+1634,2026-09-02 16:27,WhatsApp,Dúvida sobre produto,Juliana Alves,Resolvido,11.9,5
+1635,2026-09-02 16:36,Telefone,Troca/Devolução,Juliana Alves,Resolvido,19.7,4
+1636,2026-09-02 16:56,Chat do site,Entrega atrasada,Diego Rocha,Resolvido,34.8,1
+1637,2026-09-02 19:20,Loja física,Troca/Devolução,Ana Silva,Resolvido,3.8,4
+1638,2026-09-03 17:58,E-mail,Pagamento/Estorno,Diego Rocha,Resolvido,26.3,4
+1639,2026-09-03 18:55,E-mail,Troca/Devolução,Juliana Alves,Resolvido,5.4,5
+1640,2026-09-04 08:43,Chat do site,Entrega atrasada,Diego Rocha,Resolvido,26.6,4
+1641,2026-09-04 09:03,E-mail,Entrega atrasada,Carlos Souza,Resolvido,27.9,3
+1642,2026-09-04 10:28,Telefone,Pagamento/Estorno,Diego Rocha,Resolvido,21.6,3
+1643,2026-09-04 10:58,WhatsApp,Elogio,Diego Rocha,Resolvido,11.7,5
+1644,2026-09-04 13:22,WhatsApp,Entrega atrasada,Carlos Souza,Resolvido,25.9,2
+1645,2026-09-04 13:53,Chat do site,Troca/Devolução,Juliana Alves,Resolvido,20.1,4
+1646,2026-09-04 14:36,Telefone,Troca/Devolução,Diego Rocha,Resolvido,13.1,3
+1647,2026-09-04 20:39,Chat do site,Entrega atrasada,Ana Silva,Resolvido,2.4,5
+1648,2026-09-05 10:20,Telefone,Troca/Devolução,Juliana Alves,Resolvido,29.0,
+1649,2026-09-05 17:58,WhatsApp,Troca/Devolução,Juliana Alves,Resolvido,0.6,4
+1650,2026-09-05 18:34,Telefone,Dúvida sobre produto,Beatriz Lima,Resolvido,6.5,4
+1651,2026-09-05 19:12,Chat do site,Pagamento/Estorno,Carlos Souza,Resolvido,26.9,3
+1652,2026-09-06 09:08,WhatsApp,Entrega atrasada,Carlos Souza,Resolvido,14.1,3
+1653,2026-09-06 09:53,WhatsApp,Troca/Devolução,Ana Silva,Resolvido,12.0,5
+1654,2026-09-06 11:53,E-mail,Elogio,Juliana Alves,Resolvido,4.9,5
+1655,2026-09-06 15:57,Chat do site,Entrega atrasada,Beatriz Lima,Resolvido,39.7,1
+1656,2026-09-06 16:26,Telefone,Troca/Devolução,Ana Silva,Resolvido,7.1,4
+1657,2026-09-06 20:37,Chat do site,Entrega atrasada,Ana Silva,Resolvido,9.9,4
+1658,2026-09-07 09:50,Loja física,Entrega atrasada,Juliana Alves,Resolvido,25.6,3
+1659,2026-09-07 10:42,Telefone,Troca/Devolução,Ana Silva,Resolvido,5.3,
+1660,2026-09-07 14:52,Chat do site,Elogio,Carlos Souza,Resolvido,5.8,5
+1661,2026-09-07 15:03,Telefone,Elogio,Ana Silva,Resolvido,2.1,4
+1662,2026-09-07 18:23,Telefone,Troca/Devolução,Ana Silva,Resolvido,18.8,4
+1663,2026-09-07 20:30,Telefone,Troca/Devolução,Juliana Alves,Resolvido,6.0,3
+1664,2026-09-08 10:37,Chat do site,Elogio,Beatriz Lima,Resolvido,3.9,4
+1665,2026-09-08 13:25,Telefone,Pagamento/Estorno,Juliana Alves,Resolvido,33.0,3
+1666,2026-09-08 13:44,Telefone,Entrega atrasada,Diego Rocha,Resolvido,29.4,2
+1667,2026-09-08 16:27,E-mail,Elogio,Juliana Alves,Resolvido,3.1,5
+1668,2026-09-08 19:04,WhatsApp,Pagamento/Estorno,Juliana Alves,Resolvido,38.2,2
+1669,2026-09-08 19:10,WhatsApp,Elogio,Diego Rocha,Resolvido,1.1,5
+1670,2026-09-08 20:52,Chat do site,Troca/Devolução,Carlos Souza,Resolvido,0.5,3
+1671,2026-09-09 09:12,Loja física,Entrega atrasada,Ana Silva,Resolvido,24.2,4
+1672,2026-09-09 09:54,Telefone,Troca/Devolução,Diego Rocha,Resolvido,18.9,5
+1673,2026-09-09 11:30,Telefone,Entrega atrasada,Ana Silva,Resolvido,35.0,3
+1674,2026-09-09 12:30,WhatsApp,Troca/Devolução,Beatriz Lima,Resolvido,5.0,
+1675,2026-09-09 13:23,Chat do site,Produto com defeito,Carlos Souza,Resolvido,39.8,1
+1676,2026-09-09 13:33,WhatsApp,Pagamento/Estorno,Carlos Souza,Resolvido,57.2,
+1677,2026-09-09 14:55,Chat do site,Elogio,Juliana Alves,Resolvido,0.5,5
+1678,2026-09-09 17:47,E-mail,Produto com defeito,Ana Silva,Resolvido,21.6,3
+1679,2026-09-09 18:46,Telefone,Pagamento/Estorno,Beatriz Lima,Resolvido,36.5,3
+1680,2026-09-09 18:50,WhatsApp,Produto com defeito,Beatriz Lima,Resolvido,18.0,3
+1681,2026-09-09 20:38,Chat do site,Entrega atrasada,Diego Rocha,Resolvido,34.2,3
+1682,2026-09-10 08:08,Chat do site,Dúvida sobre produto,Beatriz Lima,Resolvido,10.4,4
+1683,2026-09-10 09:34,Chat do site,Entrega atrasada,Ana Silva,Resolvido,10.5,4
+1684,2026-09-10 09:39,Telefone,Entrega atrasada,Diego Rocha,Reaberto,47.5,2
+1685,2026-09-10 10:45,WhatsApp,Elogio,Juliana Alves,Resolvido,7.3,4
+1686,2026-09-10 11:40,Telefone,Pagamento/Estorno,Diego Rocha,Reaberto,21.8,2
+1687,2026-09-10 13:45,Loja física,Troca/Devolução,Ana Silva,Resolvido,20.1,5
+1688,2026-09-10 15:11,E-mail,Entrega atrasada,Ana Silva,Resolvido,32.0,
+1689,2026-09-10 15:18,WhatsApp,Produto com defeito,Ana Silva,Resolvido,14.4,
+1690,2026-09-10 20:22,Telefone,Pagamento/Estorno,Ana Silva,Resolvido,34.9,3
+1691,2026-09-10 20:28,Chat do site,Elogio,Carlos Souza,Resolvido,10.6,5
+1692,2026-09-11 09:51,Telefone,Dúvida sobre produto,Ana Silva,Resolvido,5.7,4
+1693,2026-09-11 11:04,Telefone,Troca/Devolução,Juliana Alves,Resolvido,22.4,4
+1694,2026-09-11 16:33,Telefone,Troca/Devolução,Diego Rocha,Resolvido,0.5,4
+1695,2026-09-11 18:20,Telefone,Produto com defeito,Ana Silva,Resolvido,15.1,4
+1696,2026-09-11 19:30,WhatsApp,Elogio,Diego Rocha,Resolvido,10.8,
+1697,2026-09-11 20:29,Chat do site,Troca/Devolução,Ana Silva,Resolvido,18.8,4
+1698,2026-09-11 20:59,E-mail,Troca/Devolução,Juliana Alves,Resolvido,31.2,3
+1699,2026-09-12 14:59,Telefone,Produto com defeito,Juliana Alves,Resolvido,9.0,3
+1700,2026-09-12 16:39,WhatsApp,Entrega atrasada,Ana Silva,Resolvido,7.6,3
+1701,2026-09-12 17:39,Loja física,Dúvida sobre produto,Juliana Alves,Resolvido,12.0,4
+1702,2026-09-12 19:05,WhatsApp,Troca/Devolução,Carlos Souza,Resolvido,32.6,2
+1703,2026-09-12 19:53,WhatsApp,Elogio,Beatriz Lima,Resolvido,6.2,5
+1704,2026-09-13 08:00,WhatsApp,Troca/Devolução,Beatriz Lima,Resolvido,15.1,4
+1705,2026-09-13 08:14,E-mail,Pagamento/Estorno,Beatriz Lima,Resolvido,33.3,2
+1706,2026-09-13 12:29,Telefone,Elogio,Diego Rocha,Resolvido,1.0,5
+1707,2026-09-13 16:42,Telefone,Produto com defeito,Ana Silva,Resolvido,15.0,
+1708,2026-09-13 18:34,WhatsApp,Elogio,Diego Rocha,Resolvido,5.3,5
+1709,2026-09-14 08:55,WhatsApp,Pagamento/Estorno,Beatriz Lima,Reaberto,31.2,1
+1710,2026-09-14 09:57,Telefone,Produto com defeito,Diego Rocha,Resolvido,15.5,3
+1711,2026-09-14 13:45,Chat do site,Troca/Devolução,Diego Rocha,Resolvido,22.0,3
+1712,2026-09-14 14:11,WhatsApp,Produto com defeito,Ana Silva,Resolvido,12.1,4
+1713,2026-09-14 15:24,Telefone,Elogio,Carlos Souza,Resolvido,8.7,
+1714,2026-09-14 15:46,Chat do site,Entrega atrasada,Juliana Alves,Resolvido,36.2,
+1715,2026-09-14 16:13,WhatsApp,Produto com defeito,Beatriz Lima,Resolvido,22.1,3
+1716,2026-09-14 19:51,Chat do site,Elogio,Juliana Alves,Resolvido,7.5,5
+1717,2026-09-15 08:11,WhatsApp,Elogio,Beatriz Lima,Resolvido,6.7,5
+1718,2026-09-15 12:42,WhatsApp,Elogio,Diego Rocha,Resolvido,6.5,4
+1719,2026-09-15 16:40,Telefone,Pagamento/Estorno,Ana Silva,Resolvido,11.2,3
+1720,2026-09-15 16:53,WhatsApp,Dúvida sobre produto,Carlos Souza,Resolvido,12.4,3
+1721,2026-09-15 17:42,Telefone,Elogio,Beatriz Lima,Resolvido,2.0,4
+1722,2026-09-15 18:10,WhatsApp,Troca/Devolução,Juliana Alves,Resolvido,14.4,3
+1723,2026-09-15 18:48,Telefone,Troca/Devolução,Beatriz Lima,Resolvido,17.0,
+1724,2026-09-15 19:06,WhatsApp,Elogio,Carlos Souza,Resolvido,9.2,5
+1725,2026-09-15 19:33,Loja física,Produto com defeito,Ana Silva,Resolvido,22.0,4
+1726,2026-09-16 13:21,WhatsApp,Entrega atrasada,Carlos Souza,Resolvido,21.2,
+1727,2026-09-16 15:09,Telefone,Elogio,Carlos Souza,Resolvido,7.1,5
+1728,2026-09-16 19:46,Loja física,Produto com defeito,Beatriz Lima,Resolvido,27.4,3
+1729,2026-09-17 12:46,Chat do site,Dúvida sobre produto,Ana Silva,Resolvido,4.4,3
+1730,2026-09-17 12:58,Telefone,Troca/Devolução,Carlos Souza,Resolvido,0.5,4
+1731,2026-09-17 16:00,Telefone,Produto com defeito,Juliana Alves,Resolvido,6.9,4
+1732,2026-09-17 17:51,Chat do site,Pagamento/Estorno,Ana Silva,Resolvido,53.2,2
+1733,2026-09-17 18:02,Chat do site,Pagamento/Estorno,Juliana Alves,Resolvido,27.0,2
+1734,2026-09-17 18:52,WhatsApp,Pagamento/Estorno,Carlos Souza,Resolvido,38.6,1
+1735,2026-09-17 19:12,WhatsApp,Elogio,Diego Rocha,Resolvido,0.7,5
+1736,2026-09-17 19:40,Chat do site,Dúvida sobre produto,Carlos Souza,Resolvido,10.6,4
+1737,2026-09-17 20:55,E-mail,Dúvida sobre produto,Carlos Souza,Resolvido,6.6,
+1738,2026-09-18 08:48,WhatsApp,Troca/Devolução,Beatriz Lima,Resolvido,31.8,3
+1739,2026-09-18 09:57,E-mail,Elogio,Diego Rocha,Resolvido,0.5,5
+1740,2026-09-18 13:04,WhatsApp,Entrega atrasada,Beatriz Lima,Resolvido,21.4,2
+1741,2026-09-18 14:00,E-mail,Troca/Devolução,Diego Rocha,Resolvido,11.3,5
+1742,2026-09-18 14:40,Chat do site,Entrega atrasada,Carlos Souza,Resolvido,0.5,3
+1743,2026-09-18 15:53,Telefone,Troca/Devolução,Ana Silva,Resolvido,17.2,3
+1744,2026-09-18 16:35,WhatsApp,Entrega atrasada,Beatriz Lima,Resolvido,29.1,3
+1745,2026-09-18 16:43,WhatsApp,Troca/Devolução,Diego Rocha,Resolvido,6.5,4
+1746,2026-09-19 16:16,Telefone,Pagamento/Estorno,Carlos Souza,Reaberto,12.5,
+1747,2026-09-19 17:38,Telefone,Elogio,Juliana Alves,Resolvido,5.9,
+1748,2026-09-19 18:57,E-mail,Troca/Devolução,Carlos Souza,Resolvido,25.7,3
+1749,2026-09-20 18:10,WhatsApp,Elogio,Beatriz Lima,Resolvido,9.1,
+1750,2026-09-21 10:54,E-mail,Entrega atrasada,Beatriz Lima,Resolvido,29.9,
+1751,2026-09-21 11:07,WhatsApp,Elogio,Carlos Souza,Resolvido,4.0,5
+1752,2026-09-21 13:57,WhatsApp,Troca/Devolução,Ana Silva,Resolvido,0.5,5
+1753,2026-09-21 14:30,E-mail,Elogio,Ana Silva,Resolvido,7.1,4
+1754,2026-09-21 14:35,Telefone,Dúvida sobre produto,Beatriz Lima,Resolvido,9.3,5
+1755,2026-09-21 18:22,WhatsApp,Troca/Devolução,Beatriz Lima,Resolvido,20.3,
+1756,2026-09-21 18:39,Telefone,Entrega atrasada,Juliana Alves,Resolvido,15.3,3
+1757,2026-09-21 18:52,Telefone,Produto com defeito,Diego Rocha,Resolvido,28.2,4
+1758,2026-09-21 20:32,Chat do site,Produto com defeito,Ana Silva,Resolvido,16.5,3
+1759,2026-09-22 09:58,Telefone,Elogio,Carlos Souza,Resolvido,6.1,5
+1760,2026-09-22 10:13,Telefone,Troca/Devolução,Ana Silva,Resolvido,7.7,5
+1761,2026-09-22 12:54,Chat do site,Entrega atrasada,Juliana Alves,Resolvido,43.1,3
+1762,2026-09-22 13:14,Loja física,Dúvida sobre produto,Ana Silva,Resolvido,1.3,4
+1763,2026-09-22 13:55,E-mail,Pagamento/Estorno,Carlos Souza,Resolvido,41.9,
+1764,2026-09-22 14:36,Telefone,Dúvida sobre produto,Ana Silva,Resolvido,4.1,3
+1765,2026-09-22 16:08,Loja física,Elogio,Ana Silva,Resolvido,4.3,5
+1766,2026-09-22 18:15,Telefone,Elogio,Ana Silva,Resolvido,6.4,
+1767,2026-09-23 08:58,Telefone,Troca/Devolução,Carlos Souza,Resolvido,16.6,4
+1768,2026-09-23 11:04,E-mail,Produto com defeito,Juliana Alves,Resolvido,20.3,3
+1769,2026-09-23 13:02,E-mail,Entrega atrasada,Ana Silva,Resolvido,28.0,3
+1770,2026-09-23 14:03,WhatsApp,Troca/Devolução,Diego Rocha,Resolvido,16.0,3
+1771,2026-09-23 18:30,E-mail,Dúvida sobre produto,Diego Rocha,Resolvido,3.7,5
+1772,2026-09-24 08:26,Telefone,Troca/Devolução,Beatriz Lima,Resolvido,0.5,4
+1773,2026-09-24 08:39,Chat do site,Troca/Devolução,Ana Silva,Reaberto,17.2,2
+1774,2026-09-24 17:28,Telefone,Dúvida sobre produto,Beatriz Lima,Resolvido,8.0,4
+1775,2026-09-25 10:22,Chat do site,Pagamento/Estorno,Diego Rocha,Resolvido,39.5,1
+1776,2026-09-25 10:35,Telefone,Dúvida sobre produto,Ana Silva,Resolvido,8.3,
+1777,2026-09-25 11:13,Telefone,Troca/Devolução,Juliana Alves,Resolvido,0.5,4
+1778,2026-09-25 11:23,Telefone,Troca/Devolução,Diego Rocha,Resolvido,10.5,
+1779,2026-09-25 12:07,Chat do site,Entrega atrasada,Diego Rocha,Resolvido,0.5,4
+1780,2026-09-25 12:39,Loja física,Produto com defeito,Juliana Alves,Resolvido,9.9,4
+1781,2026-09-25 14:13,Loja física,Entrega atrasada,Beatriz Lima,Resolvido,24.2,3
+1782,2026-09-25 19:02,Chat do site,Dúvida sobre produto,Diego Rocha,Resolvido,10.0,4
+1783,2026-09-25 19:17,WhatsApp,Troca/Devolução,Ana Silva,Resolvido,24.0,4
+1784,2026-09-26 09:08,Chat do site,Entrega atrasada,Beatriz Lima,Resolvido,8.2,
+1785,2026-09-26 12:29,Chat do site,Entrega atrasada,Ana Silva,Resolvido,28.8,4
+1786,2026-09-26 13:58,Chat do site,Entrega atrasada,Diego Rocha,Reaberto,19.7,2
+1787,2026-09-26 16:28,WhatsApp,Troca/Devolução,Juliana Alves,Resolvido,12.1,4
+1788,2026-09-26 17:27,Telefone,Dúvida sobre produto,Ana Silva,Resolvido,5.5,
+1789,2026-09-26 20:43,Loja física,Dúvida sobre produto,Juliana Alves,Resolvido,9.5,
+1790,2026-09-27 09:51,Telefone,Elogio,Carlos Souza,Resolvido,10.6,5
+1791,2026-09-27 12:57,WhatsApp,Troca/Devolução,Juliana Alves,Resolvido,7.1,5
+1792,2026-09-27 13:59,WhatsApp,Pagamento/Estorno,Diego Rocha,Resolvido,16.0,2
+1793,2026-09-27 19:48,E-mail,Dúvida sobre produto,Beatriz Lima,Resolvido,2.3,4
+1794,2026-09-28 08:46,Loja física,Entrega atrasada,Carlos Souza,Resolvido,59.1,3
+1795,2026-09-28 08:58,Telefone,Troca/Devolução,Beatriz Lima,Resolvido,22.5,4
+1796,2026-09-28 10:10,E-mail,Troca/Devolução,Ana Silva,Resolvido,7.4,4
+1797,2026-09-28 10:24,E-mail,Troca/Devolução,Ana Silva,Resolvido,26.8,5
+1798,2026-09-28 13:29,Chat do site,Entrega atrasada,Diego Rocha,Resolvido,39.5,1
+1799,2026-09-28 13:48,WhatsApp,Produto com defeito,Ana Silva,Resolvido,11.8,
+1800,2026-09-28 20:19,Telefone,Pagamento/Estorno,Carlos Souza,Resolvido,29.7,2
+1801,2026-09-28 20:53,WhatsApp,Dúvida sobre produto,Ana Silva,Resolvido,3.4,4
+1802,2026-09-29 12:11,Telefone,Troca/Devolução,Diego Rocha,Resolvido,15.4,3
+1803,2026-09-29 12:20,Telefone,Produto com defeito,Carlos Souza,Resolvido,15.1,3
+1804,2026-09-29 12:31,Telefone,Dúvida sobre produto,Beatriz Lima,Resolvido,7.0,4
+1805,2026-09-29 13:40,WhatsApp,Troca/Devolução,Beatriz Lima,Resolvido,2.4,4
+1806,2026-09-29 13:51,Loja física,Dúvida sobre produto,Juliana Alves,Resolvido,3.0,5
+1807,2026-09-29 13:52,Chat do site,Dúvida sobre produto,Diego Rocha,Resolvido,4.5,5
+1808,2026-09-29 15:21,Chat do site,Dúvida sobre produto,Ana Silva,Resolvido,0.8,5
+1809,2026-09-29 17:08,Chat do site,Elogio,Beatriz Lima,Resolvido,5.6,5
+1810,2026-09-29 19:01,Chat do site,Troca/Devolução,Carlos Souza,Resolvido,38.6,3
+1811,2026-09-30 09:26,Chat do site,Troca/Devolução,Ana Silva,Resolvido,10.5,5
+1812,2026-09-30 09:32,WhatsApp,Produto com defeito,Beatriz Lima,Resolvido,18.2,
+1813,2026-09-30 09:44,Telefone,Troca/Devolução,Juliana Alves,Resolvido,25.2,5
+1814,2026-09-30 10:34,Chat do site,Pagamento/Estorno,Beatriz Lima,Resolvido,28.6,
+1815,2026-09-30 10:42,WhatsApp,Troca/Devolução,Juliana Alves,Resolvido,4.8,4
+1816,2026-09-30 12:26,WhatsApp,Dúvida sobre produto,Ana Silva,Resolvido,5.4,
+1817,2026-10-01 10:19,WhatsApp,Elogio,Juliana Alves,Resolvido,8.5,4
+1818,2026-10-01 10:55,Chat do site,Elogio,Carlos Souza,Resolvido,5.6,5
+1819,2026-10-01 11:02,Loja física,Entrega atrasada,Juliana Alves,Resolvido,26.1,
+1820,2026-10-01 11:14,WhatsApp,Produto com defeito,Beatriz Lima,Resolvido,16.3,3
+1821,2026-10-01 11:18,Telefone,Elogio,Ana Silva,Resolvido,3.8,4
+1822,2026-10-01 15:23,Chat do site,Dúvida sobre produto,Carlos Souza,Resolvido,14.3,3
+1823,2026-10-01 15:37,Loja física,Troca/Devolução,Juliana Alves,Resolvido,24.9,
+1824,2026-10-01 16:51,Telefone,Troca/Devolução,Beatriz Lima,Resolvido,20.5,5
+1825,2026-10-01 16:58,Telefone,Produto com defeito,Beatriz Lima,Resolvido,7.2,2
+1826,2026-10-01 18:08,Chat do site,Troca/Devolução,Juliana Alves,Resolvido,32.4,3
+1827,2026-10-01 19:48,Chat do site,Troca/Devolução,Carlos Souza,Resolvido,18.0,4
+1828,2026-10-01 19:58,Chat do site,Pagamento/Estorno,Diego Rocha,Resolvido,15.9,4
+1829,2026-10-02 11:33,Chat do site,Dúvida sobre produto,Beatriz Lima,Resolvido,8.1,3
+1830,2026-10-02 11:47,Loja física,Produto com defeito,Ana Silva,Resolvido,30.8,
+1831,2026-10-02 14:44,E-mail,Entrega atrasada,Carlos Souza,Resolvido,24.4,3
+1832,2026-10-02 17:19,Telefone,Elogio,Ana Silva,Resolvido,6.1,4
+1833,2026-10-03 09:25,Loja física,Dúvida sobre produto,Beatriz Lima,Resolvido,3.7,4
+1834,2026-10-03 09:32,E-mail,Produto com defeito,Juliana Alves,Resolvido,20.7,2
+1835,2026-10-03 10:34,Chat do site,Elogio,Carlos Souza,Resolvido,0.9,4
+1836,2026-10-03 12:16,Telefone,Produto com defeito,Juliana Alves,Resolvido,13.1,4
+1837,2026-10-03 13:45,Telefone,Dúvida sobre produto,Diego Rocha,Resolvido,7.4,5
+1838,2026-10-04 09:25,Telefone,Troca/Devolução,Beatriz Lima,Resolvido,14.7,
+1839,2026-10-04 14:40,Telefone,Entrega atrasada,Ana Silva,Resolvido,31.7,4
+1840,2026-10-05 09:43,Loja física,Pagamento/Estorno,Juliana Alves,Resolvido,14.9,
+1841,2026-10-05 10:40,WhatsApp,Produto com defeito,Carlos Souza,Resolvido,37.4,2
+1842,2026-10-05 10:52,WhatsApp,Troca/Devolução,Carlos Souza,Resolvido,15.2,5
+1843,2026-10-05 12:53,Chat do site,Troca/Devolução,Carlos Souza,Resolvido,5.5,4
+1844,2026-10-05 15:43,WhatsApp,Produto com defeito,Ana Silva,Resolvido,15.3,3
+1845,2026-10-05 15:47,E-mail,Entrega atrasada,Beatriz Lima,Resolvido,33.3,4
+1846,2026-10-05 17:05,Telefone,Produto com defeito,Beatriz Lima,Resolvido,26.2,3
+1847,2026-10-05 19:31,WhatsApp,Entrega atrasada,Juliana Alves,Reaberto,38.6,2
+1848,2026-10-06 10:30,E-mail,Dúvida sobre produto,Diego Rocha,Resolvido,12.6,3
+1849,2026-10-06 12:41,WhatsApp,Entrega atrasada,Juliana Alves,Resolvido,26.5,3
+1850,2026-10-06 13:50,Telefone,Entrega atrasada,Beatriz Lima,Resolvido,2.6,3
+1851,2026-10-06 14:25,WhatsApp,Produto com defeito,Beatriz Lima,Resolvido,39.2,1
+1852,2026-10-06 17:53,E-mail,Troca/Devolução,Carlos Souza,Resolvido,15.2,3
+1853,2026-10-06 18:58,Loja física,Elogio,Juliana Alves,Resolvido,7.4,
+1854,2026-10-06 19:34,Telefone,Dúvida sobre produto,Beatriz Lima,Resolvido,10.1,5
+1855,2026-10-06 19:36,WhatsApp,Entrega atrasada,Beatriz Lima,Resolvido,6.7,4
+1856,2026-10-07 11:31,WhatsApp,Entrega atrasada,Ana Silva,Resolvido,35.2,2
+1857,2026-10-07 13:40,E-mail,Elogio,Juliana Alves,Resolvido,6.0,4
+1858,2026-10-07 18:28,E-mail,Dúvida sobre produto,Carlos Souza,Resolvido,7.8,5
+1859,2026-10-07 19:06,Telefone,Troca/Devolução,Beatriz Lima,Resolvido,19.9,
+1860,2026-10-08 10:29,WhatsApp,Troca/Devolução,Juliana Alves,Resolvido,11.3,4
+1861,2026-10-08 11:08,WhatsApp,Entrega atrasada,Beatriz Lima,Resolvido,17.1,3
+1862,2026-10-08 11:50,WhatsApp,Elogio,Beatriz Lima,Resolvido,6.1,5
+1863,2026-10-08 13:10,Chat do site,Troca/Devolução,Ana Silva,Resolvido,18.3,4
+1864,2026-10-08 14:24,E-mail,Troca/Devolução,Diego Rocha,Resolvido,6.1,4
+1865,2026-10-08 14:37,Chat do site,Entrega atrasada,Beatriz Lima,Reaberto,25.1,2
+1866,2026-10-08 16:03,Telefone,Troca/Devolução,Beatriz Lima,Resolvido,7.3,4
+1867,2026-10-08 16:21,Telefone,Produto com defeito,Juliana Alves,Resolvido,32.2,3
+1868,2026-10-08 17:26,Chat do site,Dúvida sobre produto,Beatriz Lima,Resolvido,7.1,4
+1869,2026-10-08 19:00,E-mail,Troca/Devolução,Juliana Alves,Resolvido,17.6,4
+1870,2026-10-09 11:36,WhatsApp,Troca/Devolução,Diego Rocha,Resolvido,19.6,
+1871,2026-10-09 12:16,Loja física,Elogio,Juliana Alves,Resolvido,5.9,3
+1872,2026-10-09 14:01,WhatsApp,Dúvida sobre produto,Ana Silva,Resolvido,5.0,5
+1873,2026-10-09 14:52,Chat do site,Dúvida sobre produto,Diego Rocha,Resolvido,3.4,
+1874,2026-10-09 16:05,Chat do site,Elogio,Diego Rocha,Resolvido,5.2,5
+1875,2026-10-09 19:40,Chat do site,Troca/Devolução,Ana Silva,Resolvido,9.5,4
+1876,2026-10-09 20:52,Telefone,Troca/Devolução,Diego Rocha,Resolvido,19.5,3
+1877,2026-10-10 08:36,Telefone,Produto com defeito,Beatriz Lima,Resolvido,20.7,4
+1878,2026-10-10 11:08,Chat do site,Troca/Devolução,Diego Rocha,Resolvido,31.4,3
+1879,2026-10-10 11:47,WhatsApp,Pagamento/Estorno,Beatriz Lima,Resolvido,46.2,1
+1880,2026-10-10 15:09,Telefone,Dúvida sobre produto,Juliana Alves,Resolvido,5.2,5
+1881,2026-10-10 15:45,Loja física,Troca/Devolução,Beatriz Lima,Resolvido,5.1,5
+1882,2026-10-10 16:10,E-mail,Dúvida sobre produto,Beatriz Lima,Resolvido,16.9,5
+1883,2026-10-10 16:29,WhatsApp,Troca/Devolução,Diego Rocha,Resolvido,19.9,4
+1884,2026-10-10 17:06,Chat do site,Produto com defeito,Beatriz Lima,Resolvido,21.3,4
+1885,2026-10-10 17:34,WhatsApp,Entrega atrasada,Carlos Souza,Resolvido,52.1,2
+1886,2026-10-10 18:03,E-mail,Produto com defeito,Carlos Souza,Resolvido,38.8,2
+1887,2026-10-10 20:36,WhatsApp,Elogio,Diego Rocha,Resolvido,3.6,5
+1888,2026-10-10 20:47,Chat do site,Troca/Devolução,Ana Silva,Resolvido,8.5,4
+1889,2026-10-11 08:01,Loja física,Entrega atrasada,Ana Silva,Resolvido,28.7,3
+1890,2026-10-11 10:09,Telefone,Troca/Devolução,Diego Rocha,Resolvido,2.5,5
+1891,2026-10-11 11:17,WhatsApp,Troca/Devolução,Carlos Souza,Resolvido,18.2,5
+1892,2026-10-11 12:14,WhatsApp,Elogio,Ana Silva,Resolvido,6.3,
+1893,2026-10-11 12:15,WhatsApp,Entrega atrasada,Carlos Souza,Resolvido,47.0,
+1894,2026-10-11 14:35,WhatsApp,Dúvida sobre produto,Ana Silva,Resolvido,5.0,5
+1895,2026-10-11 14:54,Chat do site,Troca/Devolução,Beatriz Lima,Resolvido,16.2,4
+1896,2026-10-11 19:16,Telefone,Troca/Devolução,Diego Rocha,Resolvido,24.4,3
+1897,2026-10-11 20:44,Chat do site,Elogio,Ana Silva,Resolvido,2.0,
+1898,2026-10-12 08:09,Loja física,Pagamento/Estorno,Carlos Souza,Resolvido,52.0,1
+1899,2026-10-12 10:11,Telefone,Troca/Devolução,Diego Rocha,Resolvido,34.7,2
+1900,2026-10-12 11:19,WhatsApp,Troca/Devolução,Carlos Souza,Resolvido,35.6,3
+1901,2026-10-12 12:22,Chat do site,Troca/Devolução,Carlos Souza,Resolvido,46.3,4
+1902,2026-10-12 17:41,Chat do site,Entrega atrasada,Juliana Alves,Reaberto,44.3,1
+1903,2026-10-12 18:06,E-mail,Entrega atrasada,Beatriz Lima,Resolvido,0.5,
+1904,2026-10-12 18:29,Loja física,Elogio,Diego Rocha,Resolvido,9.6,5
+1905,2026-10-12 18:30,Chat do site,Troca/Devolução,Diego Rocha,Resolvido,8.7,4
+1906,2026-10-12 18:58,WhatsApp,Dúvida sobre produto,Beatriz Lima,Resolvido,7.3,4
+1907,2026-10-12 19:03,Chat do site,Troca/Devolução,Diego Rocha,Resolvido,31.0,4
+1908,2026-10-13 08:17,Telefone,Elogio,Carlos Souza,Resolvido,4.2,5
+1909,2026-10-13 09:45,WhatsApp,Entrega atrasada,Ana Silva,Resolvido,1.4,5
+1910,2026-10-13 11:59,Telefone,Elogio,Beatriz Lima,Resolvido,3.7,
+1911,2026-10-13 12:36,WhatsApp,Pagamento/Estorno,Beatriz Lima,Resolvido,14.0,
+1912,2026-10-13 12:44,E-mail,Dúvida sobre produto,Carlos Souza,Resolvido,8.9,5
+1913,2026-10-13 13:00,WhatsApp,Troca/Devolução,Juliana Alves,Resolvido,13.2,
+1914,2026-10-13 14:01,WhatsApp,Dúvida sobre produto,Beatriz Lima,Resolvido,6.3,
+1915,2026-10-13 16:06,Chat do site,Pagamento/Estorno,Diego Rocha,Reaberto,47.1,1
+1916,2026-10-13 16:58,Chat do site,Dúvida sobre produto,Diego Rocha,Resolvido,4.9,5
+1917,2026-10-13 17:16,Chat do site,Pagamento/Estorno,Carlos Souza,Reaberto,27.1,2
+1918,2026-10-13 18:18,Chat do site,Troca/Devolução,Ana Silva,Resolvido,19.6,5
+1919,2026-10-13 20:24,Chat do site,Dúvida sobre produto,Carlos Souza,Resolvido,12.5,4
+1920,2026-10-13 20:25,Loja física,Produto com defeito,Juliana Alves,Resolvido,20.6,
+1921,2026-10-14 10:43,Chat do site,Elogio,Juliana Alves,Resolvido,4.1,
+1922,2026-10-14 11:06,Chat do site,Troca/Devolução,Ana Silva,Resolvido,11.4,4
+1923,2026-10-14 12:31,Telefone,Produto com defeito,Ana Silva,Resolvido,27.6,4
+1924,2026-10-14 13:55,E-mail,Troca/Devolução,Diego Rocha,Resolvido,13.8,4
+1925,2026-10-14 16:02,Telefone,Troca/Devolução,Diego Rocha,Resolvido,11.5,5
+1926,2026-10-14 17:23,WhatsApp,Troca/Devolução,Carlos Souza,Resolvido,24.1,3
+1927,2026-10-14 17:49,E-mail,Dúvida sobre produto,Ana Silva,Resolvido,3.8,4
+1928,2026-10-14 18:21,Telefone,Produto com defeito,Carlos Souza,Resolvido,25.9,2
+1929,2026-10-14 19:29,Chat do site,Elogio,Diego Rocha,Resolvido,8.0,
+1930,2026-10-14 19:41,Chat do site,Pagamento/Estorno,Diego Rocha,Resolvido,36.3,3
+1931,2026-10-15 08:28,Telefone,Entrega atrasada,Beatriz Lima,Resolvido,20.8,3
+1932,2026-10-15 08:48,Loja física,Dúvida sobre produto,Diego Rocha,Resolvido,9.7,5
+1933,2026-10-15 09:01,Telefone,Troca/Devolução,Beatriz Lima,Resolvido,9.3,
+1934,2026-10-15 09:03,Telefone,Elogio,Juliana Alves,Resolvido,6.5,5
+1935,2026-10-15 10:54,WhatsApp,Entrega atrasada,Carlos Souza,Resolvido,35.9,3
+1936,2026-10-15 12:40,Telefone,Troca/Devolução,Ana Silva,Resolvido,8.3,4
+1937,2026-10-15 14:20,WhatsApp,Dúvida sobre produto,Diego Rocha,Resolvido,14.7,
+1938,2026-10-15 14:29,Telefone,Troca/Devolução,Diego Rocha,Resolvido,2.2,3
+1939,2026-10-15 18:42,WhatsApp,Elogio,Juliana Alves,Resolvido,8.8,
+1940,2026-10-15 20:35,Telefone,Elogio,Juliana Alves,Resolvido,6.2,
+1941,2026-10-16 09:39,WhatsApp,Pagamento/Estorno,Ana Silva,Resolvido,10.1,3
+1942,2026-10-16 10:44,Telefone,Elogio,Juliana Alves,Resolvido,4.4,5
+1943,2026-10-16 11:40,Loja física,Elogio,Beatriz Lima,Resolvido,2.6,
+1944,2026-10-16 13:32,Telefone,Entrega atrasada,Diego Rocha,Resolvido,12.4,3
+1945,2026-10-16 13:38,Chat do site,Troca/Devolução,Ana Silva,Resolvido,15.4,4
+1946,2026-10-16 14:46,Chat do site,Pagamento/Estorno,Ana Silva,Resolvido,17.2,3
+1947,2026-10-17 09:20,Loja física,Dúvida sobre produto,Beatriz Lima,Resolvido,5.1,5
+1948,2026-10-17 10:45,WhatsApp,Entrega atrasada,Juliana Alves,Resolvido,14.2,3
+1949,2026-10-17 15:50,WhatsApp,Produto com defeito,Ana Silva,Resolvido,16.0,
+1950,2026-10-17 16:52,Telefone,Pagamento/Estorno,Juliana Alves,Resolvido,21.4,4
+1951,2026-10-18 08:15,WhatsApp,Dúvida sobre produto,Beatriz Lima,Resolvido,5.6,4
+1952,2026-10-18 10:26,Chat do site,Produto com defeito,Juliana Alves,Resolvido,18.9,3
+1953,2026-10-18 14:39,WhatsApp,Troca/Devolução,Ana Silva,Resolvido,3.5,5
+1954,2026-10-18 15:26,WhatsApp,Dúvida sobre produto,Beatriz Lima,Resolvido,3.0,5
+1955,2026-10-18 17:18,Telefone,Troca/Devolução,Ana Silva,Resolvido,9.9,5
+1956,2026-10-18 18:07,E-mail,Produto com defeito,Diego Rocha,Resolvido,22.6,5
+1957,2026-10-18 18:58,Telefone,Troca/Devolução,Carlos Souza,Resolvido,11.2,4
+1958,2026-10-19 08:28,WhatsApp,Troca/Devolução,Carlos Souza,Resolvido,18.2,
+1959,2026-10-19 11:52,Loja física,Entrega atrasada,Ana Silva,Resolvido,6.5,3
+1960,2026-10-19 12:46,Telefone,Elogio,Beatriz Lima,Resolvido,2.8,5
+1961,2026-10-19 12:58,WhatsApp,Troca/Devolução,Ana Silva,Resolvido,12.1,4
+1962,2026-10-19 16:41,Telefone,Produto com defeito,Carlos Souza,Resolvido,36.8,2
+1963,2026-10-19 16:57,Telefone,Entrega atrasada,Carlos Souza,Resolvido,37.4,1
+1964,2026-10-19 18:36,Telefone,Elogio,Ana Silva,Resolvido,6.6,4
+1965,2026-10-19 18:40,Loja física,Elogio,Juliana Alves,Resolvido,3.1,5
+1966,2026-10-19 19:59,E-mail,Produto com defeito,Carlos Souza,Resolvido,39.1,2
+1967,2026-10-19 20:10,Chat do site,Elogio,Carlos Souza,Resolvido,6.3,
+1968,2026-10-20 10:37,E-mail,Troca/Devolução,Juliana Alves,Resolvido,9.3,5
+1969,2026-10-20 14:26,Chat do site,Elogio,Juliana Alves,Resolvido,8.5,5
+1970,2026-10-20 14:36,Loja física,Produto com defeito,Diego Rocha,Resolvido,21.1,4
+1971,2026-10-20 14:39,Telefone,Elogio,Carlos Souza,Resolvido,2.1,3
+1972,2026-10-20 15:54,Chat do site,Entrega atrasada,Ana Silva,Resolvido,19.9,4
+1973,2026-10-20 16:16,Loja física,Troca/Devolução,Carlos Souza,Resolvido,24.6,5
+1974,2026-10-20 17:09,E-mail,Entrega atrasada,Juliana Alves,Resolvido,20.3,4
+1975,2026-10-20 18:07,WhatsApp,Troca/Devolução,Carlos Souza,Resolvido,14.6,4
+1976,2026-10-20 18:18,Loja física,Troca/Devolução,Juliana Alves,Resolvido,9.8,5
+1977,2026-10-21 08:24,Telefone,Produto com defeito,Ana Silva,Resolvido,20.3,4
+1978,2026-10-21 08:24,WhatsApp,Troca/Devolução,Juliana Alves,Resolvido,0.5,4
+1979,2026-10-21 08:35,WhatsApp,Entrega atrasada,Diego Rocha,Reaberto,1.3,2
+1980,2026-10-21 10:54,Chat do site,Dúvida sobre produto,Ana Silva,Resolvido,11.0,5
+1981,2026-10-21 13:33,E-mail,Dúvida sobre produto,Diego Rocha,Resolvido,5.7,5
+1982,2026-10-21 18:48,E-mail,Entrega atrasada,Ana Silva,Reaberto,19.4,2
+1983,2026-10-21 19:05,WhatsApp,Entrega atrasada,Carlos Souza,Resolvido,29.8,3
+1984,2026-10-22 08:35,Telefone,Troca/Devolução,Diego Rocha,Resolvido,21.3,4
+1985,2026-10-22 10:02,Telefone,Elogio,Diego Rocha,Resolvido,4.3,5
+1986,2026-10-22 10:36,WhatsApp,Entrega atrasada,Diego Rocha,Resolvido,11.8,3
+1987,2026-10-22 11:24,Chat do site,Troca/Devolução,Ana Silva,Resolvido,20.4,4
+1988,2026-10-22 11:49,WhatsApp,Entrega atrasada,Beatriz Lima,Resolvido,26.9,2
+1989,2026-10-22 11:49,Telefone,Troca/Devolução,Juliana Alves,Resolvido,7.6,4
+1990,2026-10-22 13:41,E-mail,Elogio,Diego Rocha,Resolvido,4.0,4
+1991,2026-10-22 17:33,WhatsApp,Dúvida sobre produto,Diego Rocha,Resolvido,10.8,4
+1992,2026-10-22 19:49,Telefone,Entrega atrasada,Beatriz Lima,Resolvido,26.7,4
+1993,2026-10-22 20:42,WhatsApp,Troca/Devolução,Carlos Souza,Resolvido,8.6,5
+1994,2026-10-23 08:30,Chat do site,Produto com defeito,Ana Silva,Resolvido,23.0,
+1995,2026-10-23 09:10,E-mail,Entrega atrasada,Ana Silva,Reaberto,15.4,2
+1996,2026-10-23 11:43,Telefone,Pagamento/Estorno,Ana Silva,Resolvido,48.8,2
+1997,2026-10-23 12:41,Chat do site,Produto com defeito,Diego Rocha,Resolvido,22.7,2
+1998,2026-10-23 12:43,Chat do site,Produto com defeito,Juliana Alves,Reaberto,20.9,1
+1999,2026-10-23 13:59,Telefone,Produto com defeito,Beatriz Lima,Resolvido,26.3,3
+2000,2026-10-23 15:02,Telefone,Entrega atrasada,Beatriz Lima,Resolvido,38.5,3
+2001,2026-10-23 19:19,Telefone,Dúvida sobre produto,Beatriz Lima,Resolvido,2.4,4
+2002,2026-10-23 19:57,Telefone,Produto com defeito,Juliana Alves,Resolvido,15.4,3
+2003,2026-10-23 20:17,E-mail,Troca/Devolução,Carlos Souza,Resolvido,29.0,3
+2004,2026-10-24 10:51,WhatsApp,Produto com defeito,Carlos Souza,Resolvido,22.1,3
+2005,2026-10-24 12:03,Chat do site,Entrega atrasada,Carlos Souza,Resolvido,16.8,4
+2006,2026-10-24 12:55,E-mail,Dúvida sobre produto,Diego Rocha,Resolvido,2.3,5
+2007,2026-10-24 16:02,E-mail,Elogio,Carlos Souza,Resolvido,6.1,5
+2008,2026-10-25 08:40,Telefone,Entrega atrasada,Diego Rocha,Resolvido,10.6,3
+2009,2026-10-25 13:33,Chat do site,Entrega atrasada,Juliana Alves,Resolvido,0.5,3
+2010,2026-10-26 08:01,Telefone,Elogio,Juliana Alves,Resolvido,11.1,5
+2011,2026-10-26 08:11,WhatsApp,Elogio,Carlos Souza,Resolvido,1.1,5
+2012,2026-10-26 08:30,Telefone,Troca/Devolução,Beatriz Lima,Resolvido,7.1,3
+2013,2026-10-26 09:50,E-mail,Troca/Devolução,Ana Silva,Resolvido,11.9,4
+2014,2026-10-26 10:53,Telefone,Pagamento/Estorno,Beatriz Lima,Resolvido,16.1,3
+2015,2026-10-26 11:58,E-mail,Produto com defeito,Diego Rocha,Resolvido,23.7,4
+2016,2026-10-26 17:11,Telefone,Produto com defeito,Beatriz Lima,Resolvido,21.8,4
+2017,2026-10-26 17:16,E-mail,Elogio,Carlos Souza,Resolvido,14.9,5
+2018,2026-10-26 18:36,Loja física,Produto com defeito,Carlos Souza,Reaberto,37.0,2
+2019,2026-10-26 19:40,E-mail,Produto com defeito,Carlos Souza,Resolvido,18.3,4
+2020,2026-10-26 20:17,Telefone,Entrega atrasada,Ana Silva,Resolvido,6.2,2
+2021,2026-10-27 09:15,Telefone,Entrega atrasada,Carlos Souza,Resolvido,7.9,
+2022,2026-10-27 10:01,WhatsApp,Pagamento/Estorno,Carlos Souza,Resolvido,35.3,
+2023,2026-10-27 11:01,Loja física,Dúvida sobre produto,Juliana Alves,Resolvido,4.0,5
+2024,2026-10-27 11:51,Chat do site,Entrega atrasada,Beatriz Lima,Resolvido,23.7,4
+2025,2026-10-27 15:08,Chat do site,Produto com defeito,Diego Rocha,Resolvido,12.9,3
+2026,2026-10-27 17:09,WhatsApp,Dúvida sobre produto,Ana Silva,Resolvido,9.2,5
+2027,2026-10-27 19:15,E-mail,Dúvida sobre produto,Carlos Souza,Resolvido,15.6,5
+2028,2026-10-28 09:00,Chat do site,Produto com defeito,Ana Silva,Resolvido,18.0,2
+2029,2026-10-28 11:50,WhatsApp,Entrega atrasada,Beatriz Lima,Resolvido,27.2,2
+2030,2026-10-28 13:46,WhatsApp,Dúvida sobre produto,Carlos Souza,Resolvido,12.2,3
+2031,2026-10-28 14:21,WhatsApp,Troca/Devolução,Diego Rocha,Resolvido,33.8,3
+2032,2026-10-28 15:14,Telefone,Elogio,Beatriz Lima,Resolvido,5.4,5
+2033,2026-10-28 20:11,WhatsApp,Entrega atrasada,Beatriz Lima,Resolvido,42.3,2
+2034,2026-10-29 10:23,Telefone,Elogio,Beatriz Lima,Resolvido,2.9,5
+2035,2026-10-29 10:41,Chat do site,Elogio,Carlos Souza,Resolvido,2.8,5
+2036,2026-10-29 13:05,Loja física,Troca/Devolução,Diego Rocha,Resolvido,31.1,3
+2037,2026-10-29 15:00,Telefone,Pagamento/Estorno,Juliana Alves,Resolvido,24.6,3
+2038,2026-10-29 16:51,WhatsApp,Entrega atrasada,Diego Rocha,Resolvido,28.1,3
+2039,2026-10-29 20:16,Telefone,Entrega atrasada,Diego Rocha,Resolvido,44.9,1
+2040,2026-10-29 20:46,E-mail,Troca/Devolução,Juliana Alves,Resolvido,17.6,4
+2041,2026-10-30 08:46,Telefone,Entrega atrasada,Ana Silva,Resolvido,18.1,3
+2042,2026-10-30 10:02,Loja física,Produto com defeito,Diego Rocha,Resolvido,9.4,3
+2043,2026-10-30 10:07,E-mail,Troca/Devolução,Carlos Souza,Resolvido,20.8,4
+2044,2026-10-30 13:49,WhatsApp,Entrega atrasada,Diego Rocha,Resolvido,29.1,2
+2045,2026-10-30 13:56,Telefone,Troca/Devolução,Carlos Souza,Resolvido,20.5,3
+2046,2026-10-30 15:54,Chat do site,Troca/Devolução,Beatriz Lima,Resolvido,6.9,
+2047,2026-10-30 16:35,WhatsApp,Dúvida sobre produto,Ana Silva,Resolvido,12.8,4
+2048,2026-10-30 16:40,WhatsApp,Pagamento/Estorno,Diego Rocha,Reaberto,43.8,2
+2049,2026-10-30 17:48,Chat do site,Entrega atrasada,Ana Silva,Resolvido,38.4,1
+2050,2026-10-30 18:50,E-mail,Elogio,Beatriz Lima,Resolvido,2.2,5
+2051,2026-10-30 19:34,Loja física,Elogio,Diego Rocha,Resolvido,8.8,
+2052,2026-10-31 08:52,Telefone,Pagamento/Estorno,Carlos Souza,Resolvido,50.8,2
+2053,2026-10-31 10:50,Loja física,Elogio,Diego Rocha,Resolvido,4.0,4
+2054,2026-10-31 12:32,Chat do site,Entrega atrasada,Ana Silva,Resolvido,41.5,3
+2055,2026-10-31 14:36,Loja física,Elogio,Diego Rocha,Resolvido,7.8,5
+2056,2026-10-31 17:30,WhatsApp,Dúvida sobre produto,Ana Silva,Resolvido,8.0,5
+2057,2026-10-31 20:12,WhatsApp,Pagamento/Estorno,Ana Silva,Resolvido,32.8,4
+2058,2026-11-01 08:09,E-mail,Elogio,Carlos Souza,Resolvido,11.0,5
+2059,2026-11-01 08:39,Chat do site,Troca/Devolução,Carlos Souza,Resolvido,25.1,4
+2060,2026-11-01 11:52,Telefone,Entrega atrasada,Beatriz Lima,Resolvido,35.0,3
+2061,2026-11-01 14:18,Telefone,Dúvida sobre produto,Juliana Alves,Resolvido,4.4,4
+2062,2026-11-01 14:28,WhatsApp,Dúvida sobre produto,Carlos Souza,Resolvido,14.8,4
+2063,2026-11-01 15:06,Telefone,Produto com defeito,Ana Silva,Resolvido,12.3,4
+2064,2026-11-01 18:45,WhatsApp,Elogio,Juliana Alves,Resolvido,5.1,
+2065,2026-11-02 09:44,Chat do site,Dúvida sobre produto,Juliana Alves,Resolvido,7.9,5
+2066,2026-11-02 12:39,WhatsApp,Troca/Devolução,Carlos Souza,Resolvido,24.0,3
+2067,2026-11-02 14:50,Telefone,Elogio,Juliana Alves,Resolvido,5.5,5
+2068,2026-11-02 16:16,Telefone,Entrega atrasada,Carlos Souza,Reaberto,22.9,2
+2069,2026-11-02 17:18,WhatsApp,Entrega atrasada,Juliana Alves,Resolvido,45.2,2
+2070,2026-11-02 17:56,Telefone,Pagamento/Estorno,Carlos Souza,Resolvido,61.7,1
+2071,2026-11-02 18:16,Chat do site,Pagamento/Estorno,Beatriz Lima,Resolvido,26.9,
+2072,2026-11-02 18:20,Telefone,Pagamento/Estorno,Carlos Souza,Resolvido,22.7,4
+2073,2026-11-02 19:30,WhatsApp,Troca/Devolução,Juliana Alves,Resolvido,19.0,3
+2074,2026-11-02 20:39,Chat do site,Troca/Devolução,Juliana Alves,Resolvido,9.3,4
+2075,2026-11-03 08:38,Telefone,Troca/Devolução,Beatriz Lima,Resolvido,11.5,5
+2076,2026-11-03 09:46,Loja física,Pagamento/Estorno,Diego Rocha,Resolvido,62.3,
+2077,2026-11-03 09:52,Telefone,Troca/Devolução,Diego Rocha,Resolvido,29.0,5
+2078,2026-11-03 10:58,WhatsApp,Troca/Devolução,Diego Rocha,Resolvido,40.3,4
+2079,2026-11-03 11:18,Chat do site,Pagamento/Estorno,Ana Silva,Reaberto,34.2,2
+2080,2026-11-03 11:20,Chat do site,Dúvida sobre produto,Beatriz Lima,Resolvido,11.3,3
+2081,2026-11-03 11:40,WhatsApp,Elogio,Diego Rocha,Resolvido,8.3,
+2082,2026-11-03 12:41,E-mail,Pagamento/Estorno,Beatriz Lima,Reaberto,38.6,2
+2083,2026-11-03 12:53,E-mail,Elogio,Ana Silva,Resolvido,6.4,4
+2084,2026-11-03 14:52,WhatsApp,Troca/Devolução,Beatriz Lima,Resolvido,33.6,4
+2085,2026-11-03 15:14,Telefone,Dúvida sobre produto,Diego Rocha,Resolvido,9.6,3
+2086,2026-11-03 18:03,Loja física,Entrega atrasada,Carlos Souza,Reaberto,61.2,1
+2087,2026-11-03 18:23,WhatsApp,Entrega atrasada,Carlos Souza,Resolvido,70.2,1
+2088,2026-11-03 18:25,Telefone,Pagamento/Estorno,Ana Silva,Resolvido,32.8,3
+2089,2026-11-03 19:55,Chat do site,Pagamento/Estorno,Beatriz Lima,Resolvido,23.0,2
+2090,2026-11-04 10:36,Loja física,Produto com defeito,Juliana Alves,Resolvido,32.7,
+2091,2026-11-04 11:53,Telefone,Pagamento/Estorno,Beatriz Lima,Resolvido,7.7,4
+2092,2026-11-04 13:55,Telefone,Elogio,Diego Rocha,Resolvido,5.2,5
+2093,2026-11-04 15:25,Chat do site,Entrega atrasada,Ana Silva,Resolvido,24.8,3
+2094,2026-11-04 16:17,Chat do site,Produto com defeito,Juliana Alves,Resolvido,26.9,
+2095,2026-11-04 17:52,Chat do site,Troca/Devolução,Beatriz Lima,Resolvido,21.4,4
+2096,2026-11-04 20:31,WhatsApp,Troca/Devolução,Carlos Souza,Resolvido,24.4,5
+2097,2026-11-05 08:10,WhatsApp,Elogio,Carlos Souza,Resolvido,9.6,4
+2098,2026-11-05 11:23,WhatsApp,Entrega atrasada,Diego Rocha,Resolvido,13.2,4
+2099,2026-11-05 16:22,Telefone,Dúvida sobre produto,Juliana Alves,Resolvido,9.0,4
+2100,2026-11-05 16:26,WhatsApp,Dúvida sobre produto,Ana Silva,Resolvido,7.0,
+2101,2026-11-05 20:00,Loja física,Troca/Devolução,Beatriz Lima,Resolvido,10.7,4
+2102,2026-11-05 20:53,E-mail,Troca/Devolução,Diego Rocha,Resolvido,8.4,
+2103,2026-11-06 09:09,WhatsApp,Entrega atrasada,Ana Silva,Resolvido,17.7,3
+2104,2026-11-06 09:18,Telefone,Troca/Devolução,Carlos Souza,Resolvido,20.8,4
+2105,2026-11-06 10:12,WhatsApp,Pagamento/Estorno,Juliana Alves,Resolvido,23.0,
+2106,2026-11-06 10:32,Chat do site,Dúvida sobre produto,Carlos Souza,Resolvido,6.7,
+2107,2026-11-06 10:43,WhatsApp,Pagamento/Estorno,Ana Silva,Reaberto,21.5,
+2108,2026-11-06 11:05,Telefone,Produto com defeito,Diego Rocha,Resolvido,19.6,4
+2109,2026-11-06 12:43,WhatsApp,Entrega atrasada,Beatriz Lima,Resolvido,29.7,3
+2110,2026-11-06 12:48,Telefone,Dúvida sobre produto,Ana Silva,Resolvido,9.0,3
+2111,2026-11-06 14:27,WhatsApp,Dúvida sobre produto,Juliana Alves,Resolvido,7.3,
+2112,2026-11-06 16:40,Chat do site,Dúvida sobre produto,Juliana Alves,Resolvido,10.4,4
+2113,2026-11-06 18:43,Telefone,Entrega atrasada,Ana Silva,Resolvido,29.3,3
+2114,2026-11-06 19:25,Telefone,Troca/Devolução,Diego Rocha,Resolvido,24.0,
+2115,2026-11-06 20:21,Telefone,Dúvida sobre produto,Diego Rocha,Resolvido,17.4,4
+2116,2026-11-07 09:39,E-mail,Pagamento/Estorno,Carlos Souza,Resolvido,70.3,1
+2117,2026-11-07 14:47,E-mail,Pagamento/Estorno,Carlos Souza,Resolvido,40.4,2
+2118,2026-11-07 15:20,Loja física,Entrega atrasada,Beatriz Lima,Resolvido,50.4,1
+2119,2026-11-07 17:36,Telefone,Pagamento/Estorno,Juliana Alves,Resolvido,34.8,3
+2120,2026-11-07 18:38,WhatsApp,Produto com defeito,Ana Silva,Resolvido,17.7,3
+2121,2026-11-07 19:12,E-mail,Elogio,Diego Rocha,Resolvido,3.4,5
+2122,2026-11-08 09:45,Telefone,Troca/Devolução,Diego Rocha,Resolvido,5.3,
+2123,2026-11-08 11:19,Chat do site,Dúvida sobre produto,Ana Silva,Resolvido,5.7,5
+2124,2026-11-08 14:08,Telefone,Pagamento/Estorno,Ana Silva,Resolvido,20.2,3
+2125,2026-11-08 14:34,Telefone,Entrega atrasada,Juliana Alves,Resolvido,33.7,3
+2126,2026-11-08 15:26,Telefone,Troca/Devolução,Ana Silva,Resolvido,17.2,4
+2127,2026-11-08 15:50,WhatsApp,Pagamento/Estorno,Carlos Souza,Resolvido,36.7,
+2128,2026-11-08 17:01,E-mail,Produto com defeito,Beatriz Lima,Resolvido,7.5,
+2129,2026-11-08 19:13,Chat do site,Entrega atrasada,Ana Silva,Resolvido,23.6,
+2130,2026-11-09 10:14,Telefone,Entrega atrasada,Diego Rocha,Reaberto,35.3,2
+2131,2026-11-09 10:17,WhatsApp,Elogio,Diego Rocha,Resolvido,4.5,5
+2132,2026-11-09 11:26,E-mail,Produto com defeito,Ana Silva,Resolvido,29.9,
+2133,2026-11-09 12:33,Telefone,Troca/Devolução,Juliana Alves,Resolvido,20.4,
+2134,2026-11-09 14:57,WhatsApp,Dúvida sobre produto,Juliana Alves,Resolvido,12.5,5
+2135,2026-11-09 17:09,Telefone,Elogio,Beatriz Lima,Resolvido,3.8,
+2136,2026-11-09 17:09,Chat do site,Entrega atrasada,Ana Silva,Resolvido,32.3,3
+2137,2026-11-09 18:11,Telefone,Entrega atrasada,Juliana Alves,Resolvido,41.6,2
+2138,2026-11-10 09:50,Chat do site,Elogio,Diego Rocha,Resolvido,8.5,
+2139,2026-11-10 11:48,WhatsApp,Dúvida sobre produto,Beatriz Lima,Resolvido,1.5,3
+2140,2026-11-10 14:34,Telefone,Entrega atrasada,Ana Silva,Resolvido,26.5,3
+2141,2026-11-10 16:07,Telefone,Elogio,Ana Silva,Resolvido,4.7,5
+2142,2026-11-10 17:56,Chat do site,Entrega atrasada,Diego Rocha,Resolvido,54.6,
+2143,2026-11-10 18:18,Telefone,Dúvida sobre produto,Beatriz Lima,Resolvido,6.1,5
+2144,2026-11-10 18:46,WhatsApp,Dúvida sobre produto,Carlos Souza,Resolvido,17.6,5
+2145,2026-11-10 20:12,WhatsApp,Elogio,Juliana Alves,Resolvido,9.3,5
+2146,2026-11-11 08:21,WhatsApp,Produto com defeito,Juliana Alves,Resolvido,24.3,3
+2147,2026-11-11 09:11,E-mail,Dúvida sobre produto,Diego Rocha,Resolvido,10.2,
+2148,2026-11-11 09:38,Telefone,Troca/Devolução,Ana Silva,Resolvido,5.0,4
+2149,2026-11-11 10:43,Telefone,Pagamento/Estorno,Juliana Alves,Resolvido,41.3,2
+2150,2026-11-11 11:45,WhatsApp,Produto com defeito,Diego Rocha,Resolvido,9.1,4
+2151,2026-11-11 13:15,Telefone,Dúvida sobre produto,Beatriz Lima,Resolvido,5.5,3
+2152,2026-11-11 13:52,WhatsApp,Troca/Devolução,Juliana Alves,Resolvido,9.8,5
+2153,2026-11-11 14:45,E-mail,Entrega atrasada,Carlos Souza,Resolvido,70.7,1
+2154,2026-11-11 14:50,Chat do site,Dúvida sobre produto,Diego Rocha,Resolvido,5.3,5
+2155,2026-11-11 15:11,WhatsApp,Pagamento/Estorno,Ana Silva,Resolvido,8.9,2
+2156,2026-11-11 15:21,E-mail,Produto com defeito,Ana Silva,Resolvido,15.5,5
+2157,2026-11-11 17:10,Telefone,Entrega atrasada,Carlos Souza,Resolvido,28.9,3
+2158,2026-11-11 18:59,E-mail,Entrega atrasada,Carlos Souza,Resolvido,52.3,2
+2159,2026-11-11 19:55,WhatsApp,Troca/Devolução,Diego Rocha,Resolvido,12.1,3
+2160,2026-11-11 20:47,WhatsApp,Pagamento/Estorno,Beatriz Lima,Resolvido,39.2,3
+2161,2026-11-11 20:53,Loja física,Produto com defeito,Carlos Souza,Resolvido,34.4,4
+2162,2026-11-12 09:37,E-mail,Elogio,Juliana Alves,Resolvido,8.1,
+2163,2026-11-12 13:33,Chat do site,Produto com defeito,Juliana Alves,Resolvido,17.7,4
+2164,2026-11-12 13:36,Telefone,Entrega atrasada,Ana Silva,Resolvido,7.2,
+2165,2026-11-12 13:54,Telefone,Entrega atrasada,Carlos Souza,Resolvido,32.5,2
+2166,2026-11-12 14:06,E-mail,Produto com defeito,Juliana Alves,Resolvido,30.2,4
+2167,2026-11-12 14:19,Loja física,Dúvida sobre produto,Diego Rocha,Resolvido,5.7,5
+2168,2026-11-12 16:26,WhatsApp,Entrega atrasada,Ana Silva,Resolvido,8.5,1
+2169,2026-11-12 17:10,Telefone,Dúvida sobre produto,Diego Rocha,Resolvido,4.9,
+2170,2026-11-12 17:29,Loja física,Dúvida sobre produto,Ana Silva,Resolvido,4.8,4
+2171,2026-11-13 08:22,E-mail,Entrega atrasada,Diego Rocha,Resolvido,19.1,4
+2172,2026-11-13 10:31,WhatsApp,Elogio,Diego Rocha,Resolvido,8.1,
+2173,2026-11-13 15:17,Telefone,Entrega atrasada,Juliana Alves,Resolvido,41.3,3
+2174,2026-11-13 17:40,WhatsApp,Produto com defeito,Ana Silva,Resolvido,23.9,5
+2175,2026-11-13 18:09,WhatsApp,Entrega atrasada,Beatriz Lima,Reaberto,34.4,2
+2176,2026-11-13 18:14,WhatsApp,Troca/Devolução,Beatriz Lima,Resolvido,19.2,
+2177,2026-11-13 18:20,Loja física,Elogio,Beatriz Lima,Resolvido,3.6,3
+2178,2026-11-14 08:10,Chat do site,Entrega atrasada,Juliana Alves,Resolvido,31.7,2
+2179,2026-11-14 08:36,WhatsApp,Troca/Devolução,Carlos Souza,Resolvido,12.9,
+2180,2026-11-14 10:19,WhatsApp,Elogio,Carlos Souza,Resolvido,0.6,
+2181,2026-11-14 10:43,Chat do site,Elogio,Beatriz Lima,Resolvido,9.3,5
+2182,2026-11-14 13:16,Loja física,Produto com defeito,Ana Silva,Reaberto,15.0,2
+2183,2026-11-14 13:35,WhatsApp,Elogio,Carlos Souza,Resolvido,1.7,5
+2184,2026-11-14 20:10,E-mail,Produto com defeito,Ana Silva,Resolvido,17.2,
+2185,2026-11-14 20:20,Telefone,Pagamento/Estorno,Diego Rocha,Resolvido,29.4,3
+2186,2026-11-15 10:06,WhatsApp,Dúvida sobre produto,Juliana Alves,Resolvido,8.7,
+2187,2026-11-15 18:05,Chat do site,Produto com defeito,Ana Silva,Resolvido,18.7,3
+2188,2026-11-15 18:46,E-mail,Troca/Devolução,Beatriz Lima,Resolvido,8.2,3
+2189,2026-11-16 09:51,Chat do site,Troca/Devolução,Carlos Souza,Resolvido,16.1,
+2190,2026-11-16 11:09,Chat do site,Elogio,Juliana Alves,Resolvido,11.2,4
+2191,2026-11-16 11:37,E-mail,Pagamento/Estorno,Beatriz Lima,Resolvido,32.6,4
+2192,2026-11-16 12:22,Telefone,Troca/Devolução,Beatriz Lima,Resolvido,26.2,3
+2193,2026-11-16 14:26,Chat do site,Entrega atrasada,Beatriz Lima,Resolvido,22.7,
+2194,2026-11-16 16:16,WhatsApp,Dúvida sobre produto,Beatriz Lima,Resolvido,0.5,
+2195,2026-11-16 16:36,Chat do site,Produto com defeito,Diego Rocha,Resolvido,38.8,5
+2196,2026-11-16 17:36,WhatsApp,Produto com defeito,Juliana Alves,Resolvido,23.6,3
+2197,2026-11-16 18:37,Chat do site,Produto com defeito,Juliana Alves,Resolvido,36.2,2
+2198,2026-11-16 19:10,Telefone,Dúvida sobre produto,Diego Rocha,Resolvido,0.5,
+2199,2026-11-16 20:35,WhatsApp,Entrega atrasada,Juliana Alves,Resolvido,37.9,2
+2200,2026-11-17 09:14,Telefone,Troca/Devolução,Ana Silva,Resolvido,0.5,5
+2201,2026-11-17 09:47,WhatsApp,Troca/Devolução,Carlos Souza,Resolvido,16.7,4
+2202,2026-11-17 13:29,Telefone,Troca/Devolução,Ana Silva,Resolvido,2.7,5
+2203,2026-11-17 13:43,Telefone,Entrega atrasada,Carlos Souza,Resolvido,33.9,3
+2204,2026-11-17 13:55,Telefone,Pagamento/Estorno,Ana Silva,Resolvido,12.3,3
+2205,2026-11-17 14:55,Telefone,Entrega atrasada,Ana Silva,Resolvido,36.1,5
+2206,2026-11-17 15:24,E-mail,Troca/Devolução,Carlos Souza,Resolvido,18.1,3
+2207,2026-11-17 15:40,Chat do site,Produto com defeito,Beatriz Lima,Resolvido,14.7,4
+2208,2026-11-17 16:04,WhatsApp,Elogio,Juliana Alves,Resolvido,5.3,5
+2209,2026-11-17 18:47,WhatsApp,Entrega atrasada,Beatriz Lima,Resolvido,9.3,
+2210,2026-11-17 19:57,Loja física,Produto com defeito,Ana Silva,Resolvido,18.1,3
+2211,2026-11-17 20:17,WhatsApp,Elogio,Beatriz Lima,Resolvido,2.1,5
+2212,2026-11-17 20:33,WhatsApp,Elogio,Carlos Souza,Resolvido,5.7,5
+2213,2026-11-18 08:09,WhatsApp,Pagamento/Estorno,Ana Silva,Resolvido,34.6,3
+2214,2026-11-18 10:55,WhatsApp,Produto com defeito,Ana Silva,Resolvido,24.3,4
+2215,2026-11-18 11:24,Telefone,Dúvida sobre produto,Ana Silva,Resolvido,4.2,
+2216,2026-11-18 12:14,Chat do site,Dúvida sobre produto,Juliana Alves,Resolvido,2.6,5
+2217,2026-11-18 15:01,WhatsApp,Dúvida sobre produto,Carlos Souza,Resolvido,1.7,5
+2218,2026-11-18 15:08,WhatsApp,Troca/Devolução,Beatriz Lima,Resolvido,17.9,3
+2219,2026-11-18 16:06,Telefone,Troca/Devolução,Beatriz Lima,Resolvido,13.0,3
+2220,2026-11-18 16:13,Telefone,Pagamento/Estorno,Carlos Souza,Resolvido,7.1,3
+2221,2026-11-18 16:46,E-mail,Troca/Devolução,Beatriz Lima,Resolvido,6.3,3
+2222,2026-11-18 17:04,Telefone,Troca/Devolução,Diego Rocha,Resolvido,17.0,4
+2223,2026-11-18 17:20,Chat do site,Troca/Devolução,Diego Rocha,Resolvido,27.5,3
+2224,2026-11-18 19:25,Telefone,Troca/Devolução,Juliana Alves,Resolvido,14.6,3
+2225,2026-11-18 19:39,WhatsApp,Troca/Devolução,Carlos Souza,Resolvido,0.5,
+2226,2026-11-18 20:13,WhatsApp,Elogio,Beatriz Lima,Resolvido,3.7,3
+2227,2026-11-19 08:21,Telefone,Troca/Devolução,Juliana Alves,Resolvido,8.3,
+2228,2026-11-19 11:30,Loja física,Entrega atrasada,Ana Silva,Resolvido,23.0,5
+2229,2026-11-19 12:54,E-mail,Entrega atrasada,Carlos Souza,Resolvido,18.2,3
+2230,2026-11-19 14:33,E-mail,Pagamento/Estorno,Juliana Alves,Resolvido,19.0,2
+2231,2026-11-19 15:08,Telefone,Elogio,Diego Rocha,Resolvido,3.7,5
+2232,2026-11-19 15:38,E-mail,Produto com defeito,Carlos Souza,Resolvido,34.2,
+2233,2026-11-19 16:45,Chat do site,Entrega atrasada,Carlos Souza,Resolvido,13.8,2
+2234,2026-11-19 19:01,WhatsApp,Entrega atrasada,Beatriz Lima,Resolvido,9.9,4
+2235,2026-11-19 19:44,WhatsApp,Dúvida sobre produto,Juliana Alves,Resolvido,6.1,
+2236,2026-11-19 20:00,Telefone,Produto com defeito,Beatriz Lima,Resolvido,30.0,3
+2237,2026-11-19 20:00,WhatsApp,Entrega atrasada,Ana Silva,Resolvido,29.4,3
+2238,2026-11-20 09:06,Telefone,Produto com defeito,Beatriz Lima,Resolvido,29.3,2
+2239,2026-11-20 13:12,WhatsApp,Pagamento/Estorno,Beatriz Lima,Resolvido,24.5,
+2240,2026-11-20 16:21,Loja física,Elogio,Diego Rocha,Resolvido,6.2,4
+2241,2026-11-20 17:25,WhatsApp,Produto com defeito,Diego Rocha,Resolvido,24.0,2
+2242,2026-11-20 17:44,WhatsApp,Dúvida sobre produto,Juliana Alves,Resolvido,7.1,4
+2243,2026-11-20 20:43,WhatsApp,Troca/Devolução,Diego Rocha,Resolvido,14.4,5
+2244,2026-11-20 20:50,Telefone,Produto com defeito,Beatriz Lima,Resolvido,24.9,3
+2245,2026-11-20 20:52,E-mail,Pagamento/Estorno,Beatriz Lima,Resolvido,27.8,
+2246,2026-11-21 10:54,Telefone,Produto com defeito,Ana Silva,Resolvido,15.8,4
+2247,2026-11-21 12:13,Chat do site,Produto com defeito,Beatriz Lima,Resolvido,14.6,
+2248,2026-11-22 08:37,Loja física,Troca/Devolução,Ana Silva,Resolvido,12.2,4
+2249,2026-11-22 17:14,Chat do site,Troca/Devolução,Ana Silva,Resolvido,14.0,3
+2250,2026-11-22 17:38,Loja física,Dúvida sobre produto,Juliana Alves,Resolvido,7.0,5
+2251,2026-11-22 18:39,WhatsApp,Dúvida sobre produto,Juliana Alves,Resolvido,10.8,5
+2252,2026-11-22 20:24,E-mail,Troca/Devolução,Ana Silva,Resolvido,17.2,5
+2253,2026-11-23 09:22,WhatsApp,Troca/Devolução,Carlos Souza,Resolvido,6.9,
+2254,2026-11-23 11:05,E-mail,Troca/Devolução,Carlos Souza,Resolvido,33.3,
+2255,2026-11-23 12:01,Telefone,Elogio,Ana Silva,Resolvido,5.6,5
+2256,2026-11-23 14:08,Telefone,Produto com defeito,Beatriz Lima,Resolvido,25.5,
+2257,2026-11-23 16:42,WhatsApp,Pagamento/Estorno,Beatriz Lima,Resolvido,20.2,4
+2258,2026-11-23 18:13,Telefone,Entrega atrasada,Carlos Souza,Resolvido,9.7,3
+2259,2026-11-23 20:14,Telefone,Produto com defeito,Diego Rocha,Resolvido,30.4,5
+2260,2026-11-24 08:27,E-mail,Dúvida sobre produto,Beatriz Lima,Resolvido,5.4,
+2261,2026-11-24 08:52,WhatsApp,Dúvida sobre produto,Juliana Alves,Resolvido,7.5,
+2262,2026-11-24 10:35,E-mail,Entrega atrasada,Beatriz Lima,Resolvido,33.4,3
+2263,2026-11-24 13:14,Telefone,Elogio,Diego Rocha,Resolvido,6.3,5
+2264,2026-11-24 13:48,Telefone,Entrega atrasada,Beatriz Lima,Resolvido,20.1,
+2265,2026-11-24 14:29,Chat do site,Elogio,Diego Rocha,Resolvido,8.0,4
+2266,2026-11-24 18:13,Telefone,Dúvida sobre produto,Juliana Alves,Resolvido,9.5,5
+2267,2026-11-24 19:24,WhatsApp,Produto com defeito,Ana Silva,Reaberto,25.7,
+2268,2026-11-24 19:35,Chat do site,Troca/Devolução,Beatriz Lima,Resolvido,14.9,5
+2269,2026-11-24 19:40,E-mail,Entrega atrasada,Diego Rocha,Resolvido,16.4,
+2270,2026-11-24 20:47,Telefone,Troca/Devolução,Carlos Souza,Resolvido,27.5,4
+2271,2026-11-25 08:16,Telefone,Elogio,Ana Silva,Resolvido,6.5,5
+2272,2026-11-25 08:34,Chat do site,Troca/Devolução,Diego Rocha,Reaberto,29.9,
+2273,2026-11-25 10:08,Telefone,Entrega atrasada,Carlos Souza,Resolvido,60.3,1
+2274,2026-11-25 10:12,Telefone,Pagamento/Estorno,Beatriz Lima,Resolvido,18.3,3
+2275,2026-11-25 12:07,Telefone,Entrega atrasada,Beatriz Lima,Resolvido,23.7,2
+2276,2026-11-25 13:21,E-mail,Entrega atrasada,Carlos Souza,Resolvido,37.4,3
+2277,2026-11-25 14:58,WhatsApp,Elogio,Beatriz Lima,Resolvido,7.4,4
+2278,2026-11-25 17:28,WhatsApp,Entrega atrasada,Beatriz Lima,Reaberto,57.8,2
+2279,2026-11-25 18:33,E-mail,Troca/Devolução,Ana Silva,Resolvido,15.6,5
+2280,2026-11-25 20:02,Telefone,Elogio,Carlos Souza,Resolvido,11.0,4
+2281,2026-11-26 08:07,Chat do site,Entrega atrasada,Diego Rocha,Resolvido,36.1,3
+2282,2026-11-26 09:56,Loja física,Pagamento/Estorno,Carlos Souza,Resolvido,33.7,3
+2283,2026-11-26 10:15,Chat do site,Pagamento/Estorno,Beatriz Lima,Reaberto,51.6,2
+2284,2026-11-26 10:44,WhatsApp,Troca/Devolução,Juliana Alves,Resolvido,11.8,
+2285,2026-11-26 10:55,Telefone,Entrega atrasada,Carlos Souza,Resolvido,81.6,1
+2286,2026-11-26 11:25,Chat do site,Produto com defeito,Diego Rocha,Resolvido,14.8,3
+2287,2026-11-26 12:14,Telefone,Entrega atrasada,Carlos Souza,Reaberto,56.7,
+2288,2026-11-26 13:24,Chat do site,Entrega atrasada,Carlos Souza,Resolvido,33.6,4
+2289,2026-11-26 14:47,Telefone,Troca/Devolução,Ana Silva,Resolvido,10.7,4
+2290,2026-11-26 17:20,E-mail,Produto com defeito,Carlos Souza,Resolvido,35.2,
+2291,2026-11-26 17:59,Loja física,Pagamento/Estorno,Diego Rocha,Reaberto,2.8,2
+2292,2026-11-27 08:00,Chat do site,Pagamento/Estorno,Beatriz Lima,Resolvido,55.0,1
+2293,2026-11-27 09:09,Telefone,Troca/Devolução,Ana Silva,Resolvido,24.5,5
+2294,2026-11-27 09:26,Telefone,Entrega atrasada,Diego Rocha,Reaberto,46.2,2
+2295,2026-11-27 09:38,WhatsApp,Dúvida sobre produto,Carlos Souza,Resolvido,15.5,4
+2296,2026-11-27 09:44,Loja física,Entrega atrasada,Ana Silva,Resolvido,27.6,3
+2297,2026-11-27 10:51,Telefone,Produto com defeito,Beatriz Lima,Resolvido,29.5,3
+2298,2026-11-27 11:01,WhatsApp,Produto com defeito,Juliana Alves,Reaberto,28.8,1
+2299,2026-11-27 11:58,Chat do site,Entrega atrasada,Ana Silva,Resolvido,61.5,1
+2300,2026-11-27 12:37,Chat do site,Entrega atrasada,Ana Silva,Resolvido,40.5,
+2301,2026-11-27 13:03,Chat do site,Entrega atrasada,Carlos Souza,Resolvido,55.4,2
+2302,2026-11-27 13:17,Chat do site,Entrega atrasada,Beatriz Lima,Resolvido,0.5,3
+2303,2026-11-27 13:25,E-mail,Entrega atrasada,Beatriz Lima,Resolvido,29.8,4
+2304,2026-11-27 13:28,Telefone,Entrega atrasada,Ana Silva,Resolvido,13.4,2
+2305,2026-11-27 14:37,Telefone,Elogio,Carlos Souza,Resolvido,11.6,
+2306,2026-11-27 14:44,Telefone,Produto com defeito,Carlos Souza,Resolvido,45.1,3
+2307,2026-11-27 14:52,WhatsApp,Pagamento/Estorno,Carlos Souza,Resolvido,22.8,2
+2308,2026-11-27 14:59,Loja física,Troca/Devolução,Diego Rocha,Resolvido,0.5,4
+2309,2026-11-27 15:00,WhatsApp,Entrega atrasada,Carlos Souza,Resolvido,11.2,3
+2310,2026-11-27 17:54,Telefone,Entrega atrasada,Diego Rocha,Resolvido,4.5,
+2311,2026-11-27 18:55,Telefone,Elogio,Beatriz Lima,Resolvido,4.6,5
+2312,2026-11-27 19:42,WhatsApp,Entrega atrasada,Beatriz Lima,Resolvido,53.4,1
+2313,2026-11-27 20:33,Telefone,Produto com defeito,Carlos Souza,Resolvido,24.5,3
+2314,2026-11-28 08:33,E-mail,Dúvida sobre produto,Juliana Alves,Resolvido,21.4,4
+2315,2026-11-28 10:18,E-mail,Dúvida sobre produto,Diego Rocha,Resolvido,0.6,
+2316,2026-11-28 11:03,Telefone,Dúvida sobre produto,Ana Silva,Resolvido,12.2,
+2317,2026-11-28 12:05,Chat do site,Produto com defeito,Carlos Souza,Resolvido,34.9,
+2318,2026-11-28 13:05,WhatsApp,Dúvida sobre produto,Beatriz Lima,Resolvido,14.6,4
+2319,2026-11-28 13:25,Telefone,Entrega atrasada,Diego Rocha,Resolvido,34.0,3
+2320,2026-11-28 15:13,WhatsApp,Produto com defeito,Beatriz Lima,Resolvido,11.5,3
+2321,2026-11-28 15:42,Telefone,Entrega atrasada,Carlos Souza,Em andamento,,
+2322,2026-11-28 16:19,Telefone,Troca/Devolução,Diego Rocha,Resolvido,0.5,4
+2323,2026-11-28 16:34,Telefone,Pagamento/Estorno,Juliana Alves,Em andamento,,
+2324,2026-11-28 17:03,Telefone,Entrega atrasada,Carlos Souza,Em andamento,,
+2325,2026-11-28 18:37,Telefone,Produto com defeito,Carlos Souza,Resolvido,52.0,3
+2326,2026-11-28 19:17,Loja física,Produto com defeito,Carlos Souza,Resolvido,46.5,3
+2327,2026-11-28 19:45,Chat do site,Entrega atrasada,Beatriz Lima,Em andamento,,
+2328,2026-11-29 09:05,Telefone,Entrega atrasada,Beatriz Lima,Em andamento,,
+2329,2026-11-29 11:25,Telefone,Produto com defeito,Diego Rocha,Em andamento,,
+2330,2026-11-29 13:43,Chat do site,Entrega atrasada,Diego Rocha,Resolvido,27.1,2
+2331,2026-11-29 14:35,Telefone,Troca/Devolução,Beatriz Lima,Resolvido,26.0,3
+2332,2026-11-29 14:51,Telefone,Pagamento/Estorno,Carlos Souza,Em andamento,,
+2333,2026-11-29 15:29,Chat do site,Entrega atrasada,Ana Silva,Resolvido,21.8,4
+2334,2026-11-29 17:48,Telefone,Troca/Devolução,Juliana Alves,Resolvido,14.7,3
+2335,2026-11-29 19:52,Chat do site,Elogio,Beatriz Lima,Resolvido,8.1,5
+2336,2026-11-29 19:56,Telefone,Entrega atrasada,Juliana Alves,Em andamento,,
+2337,2026-11-29 20:57,WhatsApp,Elogio,Beatriz Lima,Resolvido,11.6,4
+2338,2026-11-30 08:09,E-mail,Entrega atrasada,Ana Silva,Em andamento,,
+2339,2026-11-30 08:24,E-mail,Entrega atrasada,Juliana Alves,Em andamento,,
+2340,2026-11-30 08:55,WhatsApp,Elogio,Carlos Souza,Resolvido,10.0,4
+2341,2026-11-30 08:56,E-mail,Pagamento/Estorno,Carlos Souza,Em andamento,,
+2342,2026-11-30 08:57,E-mail,Pagamento/Estorno,Beatriz Lima,Em andamento,,
+2343,2026-11-30 09:12,Chat do site,Pagamento/Estorno,Diego Rocha,Em andamento,,
+2344,2026-11-30 09:43,Telefone,Entrega atrasada,Beatriz Lima,Em andamento,,
+2345,2026-11-30 09:51,Loja física,Troca/Devolução,Juliana Alves,Resolvido,8.6,4
+2346,2026-11-30 10:24,Telefone,Dúvida sobre produto,Diego Rocha,Resolvido,12.3,4
+2347,2026-11-30 11:13,Telefone,Pagamento/Estorno,Diego Rocha,Em andamento,,
+2348,2026-11-30 12:29,Chat do site,Elogio,Carlos Souza,Resolvido,0.5,5
+2349,2026-11-30 12:30,Telefone,Troca/Devolução,Beatriz Lima,Em andamento,,
+2350,2026-11-30 13:08,Telefone,Entrega atrasada,Diego Rocha,Em andamento,,
+2351,2026-11-30 13:43,Loja física,Pagamento/Estorno,Juliana Alves,Em andamento,,
+2352,2026-11-30 14:09,WhatsApp,Dúvida sobre produto,Juliana Alves,Resolvido,6.9,4
+2353,2026-11-30 14:27,Telefone,Entrega atrasada,Carlos Souza,Em andamento,,
+2354,2026-11-30 15:13,E-mail,Entrega atrasada,Diego Rocha,Em andamento,,
+2355,2026-11-30 15:35,Telefone,Entrega atrasada,Carlos Souza,Em andamento,,
+2356,2026-11-30 15:54,WhatsApp,Pagamento/Estorno,Juliana Alves,Em andamento,,
+2357,2026-11-30 16:10,Chat do site,Entrega atrasada,Juliana Alves,Em andamento,,
+2358,2026-11-30 16:23,Chat do site,Entrega atrasada,Juliana Alves,Em andamento,,
+2359,2026-11-30 16:29,WhatsApp,Elogio,Beatriz Lima,Em andamento,,
+2360,2026-11-30 16:48,WhatsApp,Troca/Devolução,Carlos Souza,Em andamento,,
+2361,2026-11-30 16:48,WhatsApp,Entrega atrasada,Juliana Alves,Em andamento,,
+2362,2026-11-30 17:02,Chat do site,Pagamento/Estorno,Juliana Alves,Em andamento,,
+2363,2026-11-30 17:58,Telefone,Pagamento/Estorno,Carlos Souza,Em andamento,,
+2364,2026-11-30 18:33,E-mail,Entrega atrasada,Beatriz Lima,Em andamento,,
+2365,2026-11-30 18:58,Telefone,Produto com defeito,Ana Silva,Em andamento,,
+2366,2026-11-30 19:26,E-mail,Entrega atrasada,Juliana Alves,Em andamento,,
+2367,2026-11-30 19:42,WhatsApp,Troca/Devolução,Ana Silva,Resolvido,3.1,5
+2368,2026-11-30 20:49,Chat do site,Entrega atrasada,Ana Silva,Em andamento,,

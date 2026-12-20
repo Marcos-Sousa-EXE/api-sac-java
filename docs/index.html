@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>API de chamados de SAC: demonstração</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#dff1f7,#06222e);--ink:light-dark(#06222e,#dff1f7);--soft:light-dark(#3b5b68,#9cc3d1);--panel:light-dark(#ffffff,#0b3140);--line:light-dark(#b9dbe7,#1c4a5b);--pink:#ff2e7e;--code:#06222e;--codeink:#dff1f7;--ok:light-dark(#0f7a4f,#5fe0a6);--bad:light-dark(#c2185b,#ff7aa8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;font-weight:600;line-height:1.05;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+code,pre,.mono{font-family:"JetBrains Mono",ui-monospace,monospace}
+pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere}
+button,input,select{font:inherit}
+:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{padding:28px 0 18px}
+.top h1{font-size:clamp(32px,5vw,48px);margin-bottom:10px}
+.top p{margin:0;max-width:70ch;color:var(--soft)}
+.nota{display:inline-block;margin-top:12px;font-size:14px;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:8px 12px;color:var(--soft)}
+</style>
+<header class="top wrap">
+  <h1>API de chamados de SAC em Java</h1>
+  <p>Escolha um endpoint, ajuste os parâmetros e clique em <b>Enviar</b> para ver a resposta. São os mesmos 1.368 chamados e as mesmas regras dos projetos em Python, C# e JavaScript.</p>
+  <span class="nota">Demonstração: para testar sem instalar nada, as respostas são calculadas aqui no navegador, com os mesmos dados e regras da API. A API de verdade é o código Java deste <a href="https://github.com/Marcos-Sousa-EXE/api-sac-java">repositório</a>, feito com Spring Boot.</span>
+</header>
+
+<style>
+.console{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:16px;padding-bottom:28px}
+.eps{display:flex;flex-direction:column;gap:8px}
+.ep{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:48px;cursor:pointer}
+.ep[aria-pressed=true]{border-color:var(--pink);box-shadow:inset 4px 0 0 var(--pink)}
+.ep span{font-size:14px}
+.m{flex:none;font:600 12px "JetBrains Mono",monospace;padding:3px 7px;border-radius:6px;color:#fff;background:#1d6fa3}
+.m.post{background:var(--pink)}
+.ep code{font-size:13px;display:block}
+.ep small{display:block;color:var(--soft);font-size:13px}
+.req{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:14px}
+.req h2{font-size:24px}
+.req .desc{margin:0;color:var(--soft)}
+.campos{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
+.campos label{display:flex;flex-direction:column;gap:4px;font-size:14px;font-weight:500}
+.campos input,.campos select,textarea{border:1px solid var(--line);border-radius:8px;padding:10px;background:var(--bg);color:var(--ink);font-size:16px;min-height:44px;width:100%}
+textarea{font-family:"JetBrains Mono",monospace;font-size:14px;min-height:130px;resize:vertical}
+.linha{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.url{flex:1 1 260px;background:var(--code);color:var(--codeink);border-radius:8px;padding:10px 12px;font-size:14px}
+.enviar{background:var(--pink);color:#fff;border:0;border-radius:8px;padding:0 22px;min-height:44px;font-weight:600;cursor:pointer}
+.resp{background:var(--code);color:var(--codeink);border-radius:12px;overflow:hidden}
+.resp header{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:10px 14px;border-bottom:1px solid #1c4a5b;font-size:14px}
+.st{font:600 13px "JetBrains Mono",monospace;padding:3px 8px;border-radius:6px;background:#0f7a4f;color:#fff}
+.st.erro{background:#c2185b}
+.hdr{color:#9cc3d1}
+.resp pre{margin:0;padding:14px;font-size:13px;line-height:1.5;max-height:520px;overflow:auto}
+.k{color:#8fd3ff}.s{color:#ffd28f}.n{color:#ff8fc0}.b{color:#b6f0c8}
+.copiar{margin-left:auto;background:transparent;color:#dff1f7;border:1px solid #1c4a5b;border-radius:6px;padding:4px 10px;min-height:32px;cursor:pointer}
+@media(max-width:820px){.console{grid-template-columns:minmax(0,1fr)}.eps{flex-direction:row;overflow-x:auto;padding-bottom:4px}.ep{flex:0 0 220px}}
+</style>
+<main class="console wrap">
+  <nav class="eps" id="eps" aria-label="Endpoints"></nav>
+  <section class="req" aria-live="polite">
+    <div>
+      <h2 id="titulo">Carregando chamados…</h2>
+      <p class="desc" id="desc"></p>
+    </div>
+    <div class="campos" id="campos"></div>
+    <label id="corpo-box" hidden style="display:flex;flex-direction:column;gap:4px;font-size:14px;font-weight:500">Corpo (JSON)
+      <textarea id="corpo" spellcheck="false"></textarea>
+    </label>
+    <div class="linha">
+      <code class="url" id="url"></code>
+      <button class="enviar" id="enviar" type="button">Enviar</button>
+    </div>
+    <div class="resp">
+      <header><span class="st" id="st">—</span><span class="hdr" id="hdr"></span><button class="copiar" id="copiar" type="button">Copiar JSON</button></header>
+      <pre id="saida">Escolha um endpoint e clique em Enviar.</pre>
+    </div>
+  </section>
+</main>
+
+<style>
+.rodape{background:var(--panel);border-top:1px solid var(--line);padding:20px 0 28px;font-size:14px;color:var(--soft)}
+.rodape a,.nota a{color:inherit;font-weight:600}
+</style>
+<footer class="rodape">
+  <div class="wrap">Dados fictícios, para demonstração. Mesma base dos projetos <a href="https://github.com/Marcos-Sousa-EXE/analise-sac-varejo">analise-sac-varejo</a> (Python), <a href="https://github.com/Marcos-Sousa-EXE/analise-chamados-csharp">analise-chamados-csharp</a> (C#) e <a href="https://marcos-sousa-exe.github.io/dashboard-sac/">dashboard-sac</a> (JavaScript). Feito por <a href="https://github.com/Marcos-Sousa-EXE">Marcos André Sousa Cardoso</a>.</div>
+</footer>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+let CHAMADOS = [];
+
+/* ---------- regras (as mesmas da classe Indicadores.java) ---------- */
+const CAB = "id_chamado,data_abertura,canal,categoria,agente,status,tempo_resolucao_horas,nota_satisfacao";
+function lerCsv(txt) {
+  const linhas = txt.replace(/^﻿/, "").trim().split(/\r?\n/);
+  if (linhas.shift().trim() !== CAB) throw new Error("Cabeçalho inesperado");
+  return linhas.filter(Boolean).map(l => {
+    const c = l.split(",");
+    return { id: +c[0], data: c[1].replace(" ", "T") + ":00", canal: c[2], categoria: c[3], agente: c[4],
+      status: c[5], tempo: c[6] === "" ? null : +c[6], nota: c[7] === "" ? null : +c[7] };
+  });
+}
+const media = v => v.length ? v.reduce((a, b) => a + b, 0) / v.length : null;
+const pct = (p, t) => t ? 100 * p / t : null;
+function resumo(lista, sla) {
+  const fin = lista.filter(c => c.status !== "Em andamento");
+  const notas = lista.filter(c => c.nota !== null).map(c => c.nota);
+  return { chamados: lista.length, emAndamento: lista.length - fin.length,
+    tempoMedioHoras: media(fin.map(c => c.tempo)), pctNoSla: pct(fin.filter(c => c.tempo <= sla).length, fin.length),
+    pctRespondeuPesquisa: pct(notas.length, lista.length), csat: pct(notas.filter(n => n >= 4).length, notas.length),
+    notaMedia: media(notas), pctReabertura: pct(lista.filter(c => c.status === "Reaberto").length, lista.length) };
+}
+const CHAVE = { categoria: c => c.categoria, canal: c => c.canal, agente: c => c.agente, mes: c => c.data.slice(0, 7) };
+function porGrupo(lista, dim, sla) {
+  const g = new Map();
+  for (const c of lista) { const k = CHAVE[dim](c); if (!g.has(k)) g.set(k, []); g.get(k).push(c); }
+  return [...g.keys()].sort().map(k => ({ grupo: k, resumo: resumo(g.get(k), sla) }));
+}
+function filtra(q) {
+  const ok = (f, v) => !f || f.toLowerCase() === v.toLowerCase();
+  return CHAMADOS.filter(c => ok(q.mes, c.data.slice(0, 7)) && ok(q.categoria, c.categoria) &&
+    ok(q.canal, c.canal) && ok(q.agente, c.agente) && ok(q.status, c.status));
+}
+const semNulos = o => Object.fromEntries(Object.entries(o).filter(([, v]) => v !== null && v !== undefined));
+const chamadoJson = c => semNulos({ id: c.id, dataAbertura: c.data, canal: c.canal, categoria: c.categoria, agente: c.agente,
+  status: c.status, tempoResolucaoHoras: c.tempo, nota: c.nota });
+const resumoJson = r => semNulos(r);
+function problema(status, titulo, detalhe, caminho, erros) {
+  const p = { type: "about:blank", title: titulo, status, detail: detalhe, instance: caminho };
+  if (erros && erros.length) p.erros = erros;
+  return { status, corpo: p };
+}
+const inteiro = v => /^-?\d+$/.test(String(v).trim());
+const numero = v => /^-?\d+(\.\d+)?$/.test(String(v).trim());
+const paramInvalido = cam => problema(400, "Parâmetro inválido", "Confira os parâmetros da consulta.", cam);
+
+/* ---------- endpoints ---------- */
+const MESES = ["", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11"];
+const EPS = [
+  { m: "GET", p: "/api/chamados", t: "Listar chamados", d: "Do mais recente para o mais antigo, com filtros e paginação.",
+    campos: [["mes", "Mês", MESES, ""], ["categoria", "Categoria", null, ""], ["canal", "Canal", null, ""], ["agente", "Agente", null, ""],
+      ["status", "Status", ["", "Resolvido", "Reaberto", "Em andamento"], ""], ["pagina", "Página", "num", "0"], ["tamanho", "Tamanho", "num", "5"]],
+    run(q, cam) {
+      if (!inteiro(q.pagina) || !inteiro(q.tamanho) || +q.pagina < 0 || +q.tamanho < 1 || +q.tamanho > 100) return paramInvalido(cam);
+      const pag = +q.pagina, tam = +q.tamanho;
+      const lista = filtra(q).slice().sort((a, b) => b.data.localeCompare(a.data));
+      const ini = Math.min(pag * tam, lista.length);
+      return { status: 200, corpo: { itens: lista.slice(ini, ini + tam).map(chamadoJson), pagina: pag, tamanho: tam,
+        totalItens: lista.length, totalPaginas: Math.ceil(lista.length / tam) } };
+    } },
+  { m: "GET", p: "/api/chamados/{id}", t: "Buscar um chamado", d: "Pelo número do chamado. Experimente um número que não existe, como 9999.",
+    campos: [["id", "Número", "num", "1001"]],
+    run(q, cam) {
+      if (!inteiro(q.id)) return paramInvalido(cam);
+      const c = CHAMADOS.find(x => x.id === +q.id);
+      return c ? { status: 200, corpo: chamadoJson(c) } : problema(404, "Chamado não encontrado", `Chamado ${+q.id} não encontrado.`, cam);
+    } },
+  { m: "POST", p: "/api/chamados", t: "Abrir um chamado", d: "Sem tempo de resolução, entra como Em andamento. Apague o canal ou ponha nota 7 para ver a validação.",
+    corpo: '{\n  "canal": "WhatsApp",\n  "categoria": "Troca/Devolução",\n  "agente": "Ana Silva"\n}', campos: [],
+    run(q, cam, corpo) {
+      let b;
+      try { b = JSON.parse(corpo); if (!b || typeof b !== "object" || Array.isArray(b)) throw 0; } catch {
+        return problema(400, "Dados inválidos", "O corpo da requisição não é um JSON válido ou tem um campo com o tipo errado.", cam); }
+      const txt = v => v === undefined || v === null || typeof v === "string";
+      const num = v => v === undefined || v === null || typeof v === "number";
+      if (!txt(b.canal) || !txt(b.categoria) || !txt(b.agente) || !num(b.tempoResolucaoHoras) || !(b.nota == null || Number.isInteger(b.nota)))
+        return problema(400, "Dados inválidos", "O corpo da requisição não é um JSON válido ou tem um campo com o tipo errado.", cam);
+      const erros = [];
+      const vazio = v => !v || !v.trim();
+      if (vazio(b.canal)) erros.push("canal: informe o canal"); else if (b.canal.length > 40) erros.push("canal: tamanho deve ser entre 0 e 40");
+      if (vazio(b.categoria)) erros.push("categoria: informe a categoria"); else if (b.categoria.length > 60) erros.push("categoria: tamanho deve ser entre 0 e 60");
+      if (vazio(b.agente)) erros.push("agente: informe o agente"); else if (b.agente.length > 60) erros.push("agente: tamanho deve ser entre 0 e 60");
+      if (b.tempoResolucaoHoras != null && b.tempoResolucaoHoras < 0) erros.push("tempoResolucaoHoras: o tempo de resolução não pode ser negativo");
+      if (b.nota != null && (b.nota < 1 || b.nota > 5)) erros.push("nota: a nota vai de 1 a 5");
+      if (erros.length) return problema(400, "Dados inválidos", "Corrija os campos indicados.", cam, erros.sort());
+      const agora = new Date(), z = n => String(n).padStart(2, "0");
+      const data = `${agora.getFullYear()}-${z(agora.getMonth() + 1)}-${z(agora.getDate())}T${z(agora.getHours())}:${z(agora.getMinutes())}:00`;
+      const novo = { id: Math.max(...CHAMADOS.map(c => c.id)) + 1, data, canal: b.canal.trim(), categoria: b.categoria.trim(), agente: b.agente.trim(),
+        status: b.tempoResolucaoHoras == null ? "Em andamento" : "Resolvido", tempo: b.tempoResolucaoHoras ?? null, nota: b.nota ?? null };
+      CHAMADOS.push(novo);
+      return { status: 201, local: `/api/chamados/${novo.id}`, corpo: chamadoJson(novo) };
+    } },
+  { m: "GET", p: "/api/indicadores", t: "Indicadores gerais", d: "Tempo médio, % no SLA, CSAT e reabertura, com os mesmos filtros da lista.",
+    campos: [["sla", "SLA (horas)", "num", "24"], ["mes", "Mês", MESES, ""], ["categoria", "Categoria", null, ""], ["canal", "Canal", null, ""], ["agente", "Agente", null, ""]],
+    run(q, cam) {
+      if (!numero(q.sla) || +q.sla <= 0) return paramInvalido(cam);
+      return { status: 200, corpo: resumoJson(resumo(filtra(q), +q.sla)) };
+    } },
+  { m: "GET", p: "/api/indicadores/por/{dimensao}", t: "Indicadores agrupados", d: "Por categoria, canal, agente ou mês.",
+    campos: [["dimensao", "Dimensão", ["mes", "categoria", "canal", "agente"], "mes"], ["sla", "SLA (horas)", "num", "24"]],
+    run(q, cam) {
+      if (!numero(q.sla) || +q.sla <= 0) return paramInvalido(cam);
+      const dim = Object.keys(CHAVE).find(k => k === String(q.dimensao).toLowerCase());
+      if (!dim) return problema(400, "Parâmetro inválido", `Dimensão inválida: '${q.dimensao}'. Use categoria, canal, agente ou mes.`, cam);
+      return { status: 200, corpo: porGrupo(CHAMADOS, dim, +q.sla).map(l => ({ grupo: l.grupo, resumo: resumoJson(l.resumo) })) };
+    } },
+  { m: "GET", p: "/api/indicadores/ofensores", t: "Principais ofensores", d: "Categorias com menos da metade dos chamados resolvidos no SLA, da pior para a melhor.",
+    campos: [["sla", "SLA (horas)", "num", "24"]],
+    run(q, cam) {
+      if (!numero(q.sla) || +q.sla <= 0) return paramInvalido(cam);
+      return { status: 200, corpo: porGrupo(CHAMADOS, "categoria", +q.sla).filter(l => l.resumo.pctNoSla !== null && l.resumo.pctNoSla < 50)
+        .sort((a, b) => a.resumo.pctNoSla - b.resumo.pctNoSla).map(l => ({ grupo: l.grupo, resumo: resumoJson(l.resumo) })) };
+    } }
+];
+
+/* ---------- tela ---------- */
+let atual = 0, ultimoJson = "";
+const esc = s => String(s).replace(/[&<>"']/g, ch => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch]));
+const DOUBLES = /"(tempoResolucaoHoras|tempoMedioHoras|pctNoSla|pctRespondeuPesquisa|csat|notaMedia|pctReabertura)": (-?\d+)(?=[,\n])/g;
+function json(o) { return JSON.stringify(o, null, 2).replace(DOUBLES, '"$1": $2.0'); }
+function realce(t) {
+  return esc(t).replace(/(&quot;[^&]*?&quot;)(\s*:)?|\b(true|false|null)\b|-?\b\d+(\.\d+)?\b/g, (m, s, dois, b) =>
+    s ? (dois ? `<span class="k">${s}</span>${dois}` : `<span class="s">${s}</span>`) : b ? `<span class="b">${m}</span>` : `<span class="n">${m}</span>`);
+}
+function opcoes(campo) {
+  const vals = [...new Set(CHAMADOS.map(c => c[campo]))].sort();
+  return ["", ...vals];
+}
+function montarEps() {
+  $("eps").innerHTML = EPS.map((e, i) =>
+    `<button class="ep" type="button" data-i="${i}" aria-pressed="${i === atual}"><span class="m ${e.m.toLowerCase()}">${e.m}</span><span><code>${esc(e.p)}</code><small>${esc(e.t)}</small></span></button>`).join("");
+}
+function montarForm() {
+  const e = EPS[atual];
+  $("titulo").textContent = e.t;
+  $("desc").textContent = e.d;
+  $("campos").innerHTML = e.campos.map(([k, rot, tipo, pad]) => {
+    const lista = Array.isArray(tipo) ? tipo : tipo === null ? opcoes(k) : null;
+    const id = `f-${atual}-${k}`;
+    if (lista) return `<label for="${id}">${esc(rot)}<select id="${id}" data-k="${k}">${lista.map(v =>
+      `<option value="${esc(v)}"${v === pad ? " selected" : ""}>${v === "" ? "Todos" : esc(v)}</option>`).join("")}</select></label>`;
+    return `<label for="${id}">${esc(rot)}<input id="${id}" data-k="${k}" value="${esc(pad)}" inputmode="decimal"></label>`;
+  }).join("");
+  $("corpo-box").hidden = !e.corpo;
+  if (e.corpo) $("corpo").value = e.corpo;
+  atualizarUrl();
+}
+function valores() {
+  const q = {};
+  for (const el of $("campos").querySelectorAll("[data-k]")) q[el.dataset.k] = el.value.trim();
+  return q;
+}
+function caminho(q) {
+  const e = EPS[atual];
+  let p = e.p.replace(/\{(\w+)\}/g, (m, k) => encodeURIComponent(q[k] ?? ""));
+  const usados = (e.p.match(/\{(\w+)\}/g) || []).map(x => x.slice(1, -1));
+  const qs = Object.entries(q).filter(([k, v]) => !usados.includes(k) && v !== "").map(([k, v]) => `${k}=${encodeURIComponent(v)}`).join("&");
+  return qs ? `${p}?${qs}` : p;
+}
+function atualizarUrl() { $("url").textContent = `${EPS[atual].m} ${caminho(valores())}`; }
+const TEXTO = { 200: "OK", 201: "Created", 400: "Bad Request", 404: "Not Found" };
+function enviar() {
+  const q = valores(), cam = caminho(q).split("?")[0];
+  const t0 = performance.now();
+  const r = EPS[atual].run(q, cam, $("corpo").value);
+  const ms = Math.max(1, Math.round(performance.now() - t0));
+  $("st").textContent = `${r.status} ${TEXTO[r.status]}`;
+  $("st").classList.toggle("erro", r.status >= 400);
+  $("hdr").textContent = (r.status >= 400 ? "Content-Type: application/problem+json" : "Content-Type: application/json") +
+    (r.local ? ` · Location: ${r.local}` : "") + ` · ${ms} ms`;
+  ultimoJson = json(r.corpo);
+  $("saida").innerHTML = realce(ultimoJson);
+}
+
+$("eps").addEventListener("click", ev => {
+  const b = ev.target.closest(".ep"); if (!b) return;
+  atual = +b.dataset.i; montarEps(); montarForm();
+  $("saida").textContent = "Clique em Enviar."; $("st").textContent = "—"; $("st").classList.remove("erro"); $("hdr").textContent = "";
+});
+$("campos").addEventListener("input", atualizarUrl);
+$("campos").addEventListener("change", atualizarUrl);
+$("enviar").addEventListener("click", enviar);
+$("copiar").addEventListener("click", async () => {
+  try { await navigator.clipboard.writeText(ultimoJson || $("saida").textContent); $("copiar").textContent = "Copiado"; }
+  catch { $("copiar").textContent = "Não deu para copiar"; }
+  setTimeout(() => $("copiar").textContent = "Copiar JSON", 1500);
+});
+
+fetch("chamados.csv").then(r => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.text(); })
+  .then(t => { CHAMADOS = lerCsv(t); montarEps(); montarForm(); enviar(); })
+  .catch(e => { $("titulo").textContent = "Não foi possível carregar os chamados"; $("desc").textContent = e.message; });
+}
+</script>
+</body>
+</html>
