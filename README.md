@@ -20,7 +20,7 @@ API REST em **Java 21 + Spring Boot 3** para consultar seis meses de chamados de
 | `GET` | `/api/indicadores/por/{dimensao}` | Indicadores por `categoria`, `canal`, `agente` ou `mes` |
 | `GET` | `/api/indicadores/ofensores` | Categorias com menos da metade dos chamados resolvidos no SLA |
 
-Com a API rodando, a documentação interativa fica em **http://localhost:8080/swagger-ui.html**, onde dá para testar cada endpoint pelo navegador.
+**Documentação interativa (Swagger):** depois de subir a API no seu computador (veja [Como rodar](#como-rodar)), abra `localhost:8080/swagger-ui.html` no navegador para testar cada endpoint. Para experimentar sem instalar nada, use a [demonstração online](https://marcos-sousa-exe.github.io/api-sac-java/).
 
 ### Exemplos
 
